@@ -1,0 +1,116 @@
+{
+  "fire": {
+    "hazard": "fire",
+    "n": 1000,
+    "accuracy": 0.896,
+    "macro_f1": 0.867,
+    "confusion": [
+      [
+        80,
+        1,
+        0
+      ],
+      [
+        8,
+        118,
+        2
+      ],
+      [
+        0,
+        15,
+        26
+      ]
+    ],
+    "top_features": [
+      [
+        "hrr_peak_kw",
+        0.2508
+      ],
+      [
+        "rise_time_s",
+        0.1387
+      ],
+      [
+        "floor_area_m2",
+        0.1284
+      ],
+      [
+        "decay_time_s",
+        0.1166
+      ],
+      [
+        "burn_plateau_s",
+        0.1094
+      ],
+      [
+        "comps_per_floor",
+        0.0538
+      ],
+      [
+        "sim_time_s",
+        0.0507
+      ],
+      [
+        "opening_ratio",
+        0.0436
+      ]
+    ]
+  },
+  "flood": {
+    "hazard": "flood",
+    "n": 1000,
+    "accuracy": 0.856,
+    "macro_f1": 0.5836,
+    "confusion": [
+      [
+        202,
+        1,
+        0
+      ],
+      [
+        27,
+        8,
+        1
+      ],
+      [
+        2,
+        5,
+        4
+      ]
+    ],
+    "top_features": [
+      [
+        "river_peak_stage_m",
+        0.2844
+      ],
+      [
+        "floors",
+        0.119
+      ],
+      [
+        "first_floor_elevation_m",
+        0.1188
+      ],
+      [
+        "building_class",
+        0.0505
+      ],
+      [
+        "imperviousness",
+        0.0499
+      ],
+      [
+        "debris_factor",
+        0.0475
+      ],
+      [
+        "drainage_capacity_mmhr",
+        0.0472
+      ],
+      [
+        "floor_height_m",
+        0.0449
+      ]
+    ]
+  }
+}

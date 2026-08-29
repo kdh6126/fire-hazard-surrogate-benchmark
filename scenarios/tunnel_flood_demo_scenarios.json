@@ -1,0 +1,67 @@
+[
+ {
+  "scenario_id": "uflood_001",
+  "length_m": 150.0,
+  "width_m": 8.0,
+  "clearance_m": 4.5,
+  "sag_depth_m": 3.6,
+  "rain_peak_mmhr": 45,
+  "rain_duration_min": 60,
+  "catchment_m2": 90000,
+  "runoff_coeff": 0.75,
+  "pump_capacity_m3s": 0.3,
+  "sim_time_min": 120
+ },
+ {
+  "scenario_id": "uflood_002",
+  "length_m": 150.0,
+  "width_m": 8.0,
+  "clearance_m": 4.5,
+  "sag_depth_m": 3.7,
+  "rain_peak_mmhr": 55,
+  "rain_duration_min": 60,
+  "catchment_m2": 120000,
+  "runoff_coeff": 0.75,
+  "pump_capacity_m3s": 0.35,
+  "sim_time_min": 120
+ },
+ {
+  "scenario_id": "uflood_003",
+  "length_m": 150.0,
+  "width_m": 8.0,
+  "clearance_m": 4.5,
+  "sag_depth_m": 4.3,
+  "rain_peak_mmhr": 65,
+  "rain_duration_min": 60,
+  "catchment_m2": 110000,
+  "runoff_coeff": 0.75,
+  "pump_capacity_m3s": 0.25,
+  "sim_time_min": 120
+ },
+ {
+  "scenario_id": "uflood_004",
+  "length_m": 150.0,
+  "width_m": 8.0,
+  "clearance_m": 4.5,
+  "sag_depth_m": 4.1,
+  "rain_peak_mmhr": 50,
+  "rain_duration_min": 60,
+  "catchment_m2": 150000,
+  "runoff_coeff": 0.75,
+  "pump_capacity_m3s": 0.4,
+  "sim_time_min": 120
+ },
+ {
+  "scenario_id": "uflood_005",
+  "length_m": 150.0,
+  "width_m": 8.0,
+  "clearance_m": 4.5,
+  "sag_depth_m": 3.6,
+  "rain_peak_mmhr": 60,
+  "rain_duration_min": 60,
+  "catchment_m2": 130000,
+  "runoff_coeff": 0.75,
+  "pump_capacity_m3s": 0.3,
+  "sim_time_min": 120
+ }
+]

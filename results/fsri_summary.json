@@ -1,0 +1,38 @@
+[
+  {
+    "hrr": 100,
+    "vent": "Closed",
+    "measured": 125.0,
+    "alpert": 84.6
+  },
+  {
+    "hrr": 100,
+    "vent": "Open",
+    "measured": 82.4,
+    "alpert": 84.6
+  },
+  {
+    "hrr": 250,
+    "vent": "Closed",
+    "measured": 184.7,
+    "alpert": 155.9
+  },
+  {
+    "hrr": 250,
+    "vent": "Open",
+    "measured": 241.3,
+    "alpert": 155.9
+  },
+  {
+    "hrr": 500,
+    "vent": "Closed",
+    "measured": 172.5,
+    "alpert": 247.5
+  },
+  {
+    "hrr": 500,
+    "vent": "Open",
+    "measured": 427.0,
+    "alpert": 247.5
+  }
+]

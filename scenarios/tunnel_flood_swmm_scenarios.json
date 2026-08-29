@@ -1,0 +1,72 @@
+[
+ {
+  "scenario_id": "uswmm_001",
+  "length_m": 150.0,
+  "width_m": 8.0,
+  "clearance_m": 4.5,
+  "sag_depth_m": 3.6,
+  "rain_peak_mmhr": 45,
+  "rain_duration_min": 60,
+  "catchment_m2": 90000,
+  "imperv_pct": 75.0,
+  "curve_number": 85.0,
+  "outlet_diam_m": 0.22,
+  "sim_time_min": 120
+ },
+ {
+  "scenario_id": "uswmm_002",
+  "length_m": 150.0,
+  "width_m": 8.0,
+  "clearance_m": 4.5,
+  "sag_depth_m": 3.7,
+  "rain_peak_mmhr": 55,
+  "rain_duration_min": 60,
+  "catchment_m2": 120000,
+  "imperv_pct": 75.0,
+  "curve_number": 85.0,
+  "outlet_diam_m": 0.26,
+  "sim_time_min": 120
+ },
+ {
+  "scenario_id": "uswmm_003",
+  "length_m": 150.0,
+  "width_m": 8.0,
+  "clearance_m": 4.5,
+  "sag_depth_m": 4.3,
+  "rain_peak_mmhr": 65,
+  "rain_duration_min": 60,
+  "catchment_m2": 110000,
+  "imperv_pct": 75.0,
+  "curve_number": 85.0,
+  "outlet_diam_m": 0.2,
+  "sim_time_min": 120
+ },
+ {
+  "scenario_id": "uswmm_004",
+  "length_m": 150.0,
+  "width_m": 8.0,
+  "clearance_m": 4.5,
+  "sag_depth_m": 4.1,
+  "rain_peak_mmhr": 50,
+  "rain_duration_min": 60,
+  "catchment_m2": 150000,
+  "imperv_pct": 75.0,
+  "curve_number": 85.0,
+  "outlet_diam_m": 0.28,
+  "sim_time_min": 120
+ },
+ {
+  "scenario_id": "uswmm_005",
+  "length_m": 150.0,
+  "width_m": 8.0,
+  "clearance_m": 4.5,
+  "sag_depth_m": 3.6,
+  "rain_peak_mmhr": 60,
+  "rain_duration_min": 60,
+  "catchment_m2": 130000,
+  "imperv_pct": 75.0,
+  "curve_number": 85.0,
+  "outlet_diam_m": 0.24,
+  "sim_time_min": 120
+ }
+]
