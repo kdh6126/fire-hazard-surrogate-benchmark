@@ -1,0 +1,172 @@
+{
+ "Duplex": {
+  "rooms_sorted": [
+   "Duplex/f0r11",
+   "Duplex/f0r13",
+   "Duplex/f0r21",
+   "Duplex/f0r7",
+   "Duplex/f1r22",
+   "Duplex/f1r29",
+   "Duplex/f1r6",
+   "Duplex/f1r9"
+  ],
+  "leave_room_out_folds": {
+   "0": [
+    "Duplex/f0r11",
+    "Duplex/f1r22"
+   ],
+   "1": [
+    "Duplex/f0r13",
+    "Duplex/f1r29"
+   ],
+   "2": [
+    "Duplex/f0r21",
+    "Duplex/f1r6"
+   ],
+   "3": [
+    "Duplex/f0r7",
+    "Duplex/f1r9"
+   ]
+  },
+  "interpolation": "even frame index (k % 2 == 0) trains, odd frames test, within every condition and floor",
+  "evaluation_window": "frames with normalized time >= 0.3 (main); full window runs use k0 = 0",
+  "timeblock": "train tn < 0.7, test tn >= 0.7",
+  "evaluation_grid": [
+   19,
+   54
+  ],
+  "thresholds": {
+   "grade1": 0.0005,
+   "grade2": 0.002,
+   "grade3": 0.005,
+   "visibility_10m": 2.87e-05,
+   "visibility_5m": 5.75e-05
+  }
+ },
+ "FZK-Haus": {
+  "rooms_sorted": [
+   "FZK-Haus/f0r2",
+   "FZK-Haus/f0r5",
+   "FZK-Haus/f0r6",
+   "FZK-Haus/f0r7",
+   "FZK-Haus/f1r2"
+  ],
+  "leave_room_out_folds": {
+   "0": [
+    "FZK-Haus/f0r2",
+    "FZK-Haus/f1r2"
+   ],
+   "1": [
+    "FZK-Haus/f0r5"
+   ],
+   "2": [
+    "FZK-Haus/f0r6"
+   ],
+   "3": [
+    "FZK-Haus/f0r7"
+   ]
+  },
+  "interpolation": "even frame index (k % 2 == 0) trains, odd frames test, within every condition and floor",
+  "evaluation_window": "frames with normalized time >= 0.3 (main); full window runs use k0 = 0",
+  "timeblock": "train tn < 0.7, test tn >= 0.7",
+  "evaluation_grid": [
+   24,
+   22
+  ],
+  "thresholds": {
+   "grade1": 0.0005,
+   "grade2": 0.002,
+   "grade3": 0.005,
+   "visibility_10m": 2.87e-05,
+   "visibility_5m": 5.75e-05
+  }
+ },
+ "SmileyWest": {
+  "rooms_sorted": [
+   "SmileyWest/f0r3",
+   "SmileyWest/f0r30",
+   "SmileyWest/f1r11",
+   "SmileyWest/f1r39",
+   "SmileyWest/f2r3",
+   "SmileyWest/f2r41",
+   "SmileyWest/f3r4",
+   "SmileyWest/f3r41"
+  ],
+  "leave_room_out_folds": {
+   "0": [
+    "SmileyWest/f0r3",
+    "SmileyWest/f2r3"
+   ],
+   "1": [
+    "SmileyWest/f0r30",
+    "SmileyWest/f2r41"
+   ],
+   "2": [
+    "SmileyWest/f1r11",
+    "SmileyWest/f3r4"
+   ],
+   "3": [
+    "SmileyWest/f1r39",
+    "SmileyWest/f3r41"
+   ]
+  },
+  "interpolation": "even frame index (k % 2 == 0) trains, odd frames test, within every condition and floor",
+  "evaluation_window": "frames with normalized time >= 0.3 (main); full window runs use k0 = 0",
+  "timeblock": "train tn < 0.7, test tn >= 0.7",
+  "evaluation_grid": [
+   101,
+   15
+  ],
+  "thresholds": {
+   "grade1": 0.0005,
+   "grade2": 0.002,
+   "grade3": 0.005,
+   "visibility_10m": 2.87e-05,
+   "visibility_5m": 5.75e-05
+  }
+ },
+ "Institute": {
+  "rooms_sorted": [
+   "Institute/f0r29",
+   "Institute/f0r4",
+   "Institute/f1r10",
+   "Institute/f1r4",
+   "Institute/f2r13",
+   "Institute/f2r2",
+   "Institute/f3r13",
+   "Institute/f3r4"
+  ],
+  "leave_room_out_folds": {
+   "0": [
+    "Institute/f0r29",
+    "Institute/f2r13"
+   ],
+   "1": [
+    "Institute/f0r4",
+    "Institute/f2r2"
+   ],
+   "2": [
+    "Institute/f1r10",
+    "Institute/f3r13"
+   ],
+   "3": [
+    "Institute/f1r4",
+    "Institute/f3r4"
+   ]
+  },
+  "interpolation": "even frame index (k % 2 == 0) trains, odd frames test, within every condition and floor",
+  "evaluation_window": "frames with normalized time >= 0.3 (main); full window runs use k0 = 0",
+  "timeblock": "train tn < 0.7, test tn >= 0.7",
+  "evaluation_grid": [
+   59,
+   26
+  ],
+  "thresholds": {
+   "grade1": 0.0005,
+   "grade2": 0.002,
+   "grade3": 0.005,
+   "visibility_10m": 2.87e-05,
+   "visibility_5m": 5.75e-05
+  }
+ }
+}

@@ -1,0 +1,497 @@
+{
+ "Duplex": {
+  "grid": [
+   38,
+   107,
+   43
+  ],
+  "n_products_with_geometry": 286,
+  "reproduction": {
+   "voxel_agreement_solids_only": 0.96318,
+   "voxel_agreement_incl_spaces_openings": 1.0,
+   "ref_only_voxels": 6437,
+   "solids_only_voxels_not_in_ref": 0,
+   "n_IfcSpace_voxels": 24140,
+   "n_IfcOpeningElement_voxels": 5043,
+   "space_voxels_in_ref": 24140,
+   "opening_voxels_in_ref": 5043
+  },
+  "class_voxels": {
+   "beam": 762,
+   "covering": 4063,
+   "door": 1009,
+   "other": 2521,
+   "stair": 719,
+   "slab": 11939,
+   "wall": 20307,
+   "window": 2226,
+   "furniture": 3673
+  },
+  "total_ref_voxels": 43141,
+  "doors": [
+   {
+    "name": "M_Single-Flush:1250mm x 2010mm:1250mm x ",
+    "door_voxels": 108,
+    "opening_cells_band": 90,
+    "blocked_asbuilt": 0.778,
+    "blocked_doors_removed": 0.333,
+    "opening_size_m": [
+     0.75,
+     1.5,
+     2.25
+    ]
+   },
+   {
+    "name": "M_Single-Flush:1250mm x 2010mm:1250mm x ",
+    "door_voxels": 108,
+    "opening_cells_band": 90,
+    "blocked_asbuilt": 0.778,
+    "blocked_doors_removed": 0.333,
+    "opening_size_m": [
+     0.75,
+     1.5,
+     2.25
+    ]
+   },
+   {
+    "name": "M_Single-Flush:0762 x 2032mm:0762 x 2032",
+    "door_voxels": 50,
+    "opening_cells_band": 20,
+    "blocked_asbuilt": 1.0,
+    "blocked_doors_removed": 0.0,
+    "opening_size_m": [
+     0.25,
+     1.0,
+     2.25
+    ]
+   },
+   {
+    "name": "M_Single-Flush:0762 x 2032mm:0762 x 2032",
+    "door_voxels": 50,
+    "opening_cells_band": 20,
+    "blocked_asbuilt": 1.0,
+    "blocked_doors_removed": 0.0,
+    "opening_size_m": [
+     0.25,
+     1.0,
+     2.25
+    ]
+   },
+   {
+    "name": "M_Single-Flush:0864 x 2032mm:0864 x 2032",
+    "door_voxels": 45,
+    "opening_cells_band": 20,
+    "blocked_asbuilt": 1.0,
+    "blocked_doors_removed": 0.0,
+    "opening_size_m": [
+     1.0,
+     0.25,
+     2.25
+    ]
+   },
+   {
+    "name": "M_Single-Flush:0864 x 2032mm:0864 x 2032",
+    "door_voxels": 92,
+    "opening_cells_band": 40,
+    "blocked_asbuilt": 1.0,
+    "blocked_doors_removed": 0.25,
+    "opening_size_m": [
+     1.0,
+     0.5,
+     2.25
+    ]
+   },
+   {
+    "name": "M_Single-Flush:0864 x 2032mm:0864 x 2032",
+    "door_voxels": 74,
+    "opening_cells_band": 40,
+    "blocked_asbuilt": 1.0,
+    "blocked_doors_removed": 0.25,
+    "opening_size_m": [
+     1.0,
+     0.5,
+     2.25
+    ]
+   },
+   {
+    "name": "M_Single-Flush:0864 x 2032mm:0864 x 2032",
+    "door_voxels": 45,
+    "opening_cells_band": 20,
+    "blocked_asbuilt": 1.0,
+    "blocked_doors_removed": 0.0,
+    "opening_size_m": [
+     1.0,
+     0.25,
+     2.25
+    ]
+   },
+   {
+    "name": "M_Single-Flush:0864 x 2032mm:0864 x 2032",
+    "door_voxels": 66,
+    "opening_cells_band": 50,
+    "blocked_asbuilt": 1.0,
+    "blocked_doors_removed": 0.3,
+    "opening_size_m": [
+     0.5,
+     1.25,
+     2.25
+    ]
+   },
+   {
+    "name": "M_Single-Flush:0864 x 2032mm:0864 x 2032",
+    "door_voxels": 66,
+    "opening_cells_band": 50,
+    "blocked_asbuilt": 1.0,
+    "blocked_doors_removed": 0.3,
+    "opening_size_m": [
+     0.5,
+     1.25,
+     2.25
+    ]
+   },
+   {
+    "name": "M_Single-Glass 1:0813 x 2420mm:0813 x 24",
+    "door_voxels": 90,
+    "opening_cells_band": 60,
+    "blocked_asbuilt": 0.833,
+    "blocked_doors_removed": 0.333,
+    "opening_size_m": [
+     1.0,
+     0.75,
+     2.75
+    ]
+   },
+   {
+    "name": "M_Single-Glass 1:0813 x 2420mm:0813 x 24",
+    "door_voxels": 105,
+    "opening_cells_band": 50,
+    "blocked_asbuilt": 1.0,
+    "blocked_doors_removed": 0.3,
+    "opening_size_m": [
+     1.25,
+     0.5,
+     2.75
+    ]
+   },
+   {
+    "name": "M_Single-Flush:0762 x 2032mm:0762 x 2032",
+    "door_voxels": 72,
+    "opening_cells_band": 40,
+    "blocked_asbuilt": 1.0,
+    "blocked_doors_removed": 0.0,
+    "opening_size_m": [
+     1.0,
+     0.5,
+     2.25
+    ]
+   },
+   {
+    "name": "M_Single-Flush:0762 x 2032mm:0762 x 2032",
+    "door_voxels": 56,
+    "opening_cells_band": 40,
+    "blocked_asbuilt": 1.0,
+    "blocked_doors_removed": 0.25,
+    "opening_size_m": [
+     1.0,
+     0.5,
+     2.25
+    ]
+   }
+  ],
+  "window_voxels": 2226,
+  "slab_openings": [
+   {
+    "slab": "Basic Roof:Live Roof over Wood",
+    "plan_cells": 30,
+    "area_m2": 1.9,
+    "free_fraction_at_slab_level": 0.4
+   },
+   {
+    "slab": "Basic Roof:Live Roof over Wood",
+    "plan_cells": 25,
+    "area_m2": 1.6,
+    "free_fraction_at_slab_level": 0.36
+   }
+  ],
+  "wall_thickness_m": {
+   "n": 113,
+   "min": 0.054,
+   "median": 0.152,
+   "max": 0.55,
+   "n_below_pitch": 68
+  },
+  "connectivity": [
+   {
+    "floor": 0,
+    "asbuilt": {
+     "n_interior_components_ge2m2": 9,
+     "largest_m2": 21.6,
+     "fire_room_component": {
+      "r13": 16,
+      "r7": 8,
+      "r11": 13,
+      "r21": 29
+     },
+     "fire_rooms_sharing_component": false,
+     "fire_room_component_area_m2": {
+      "r13": 21.6,
+      "r7": 21.6,
+      "r11": 11.8,
+      "r21": 11.6
+     }
+    },
+    "doors_open": {
+     "n_interior_components_ge2m2": 3,
+     "largest_m2": 5.1,
+     "fire_room_component": {
+      "r13": 1,
+      "r7": 1,
+      "r11": 1,
+      "r21": 1
+     },
+     "fire_rooms_sharing_component": true,
+     "fire_room_component_area_m2": {
+      "r13": 0.0,
+      "r7": 0.0,
+      "r11": 0.0,
+      "r21": 0.0
+     }
+    }
+   },
+   {
+    "floor": 1,
+    "asbuilt": {
+     "n_interior_components_ge2m2": 12,
+     "largest_m2": 17.9,
+     "fire_room_component": {
+      "r9": 9,
+      "r22": 22,
+      "r6": 6,
+      "r29": 29
+     },
+     "fire_rooms_sharing_component": false,
+     "fire_room_component_area_m2": {
+      "r9": 17.9,
+      "r22": 17.9,
+      "r6": 17.9,
+      "r29": 17.9
+     }
+    },
+    "doors_open": {
+     "n_interior_components_ge2m2": 7,
+     "largest_m2": 25.1,
+     "fire_room_component": {
+      "r9": 7,
+      "r22": 19,
+      "r6": 6,
+      "r29": 21
+     },
+     "fire_rooms_sharing_component": false,
+     "fire_room_component_area_m2": {
+      "r9": 24.6,
+      "r22": 20.8,
+      "r6": 18.4,
+      "r29": 25.1
+     }
+    }
+   },
+   {
+    "floor": 2,
+    "asbuilt": {
+     "n_interior_components_ge2m2": 1,
+     "largest_m2": 122.2,
+     "fire_room_component": {
+      "r2": 2
+     },
+     "fire_rooms_sharing_component": false,
+     "fire_room_component_area_m2": {
+      "r2": 122.2
+     }
+    },
+    "doors_open": {
+     "n_interior_components_ge2m2": 1,
+     "largest_m2": 122.2,
+     "fire_room_component": {
+      "r2": 2
+     },
+     "fire_rooms_sharing_component": false,
+     "fire_room_component_area_m2": {
+      "r2": 122.2
+     }
+    }
+   }
+  ],
+  "doors_open_voxels_removed": 1009
+ },
+ "FZK-Haus": {
+  "grid": [
+   73,
+   65,
+   30
+  ],
+  "n_products_with_geometry": 107,
+  "reproduction": {
+   "voxel_agreement_solids_only": 0.98453,
+   "voxel_agreement_incl_spaces_openings": 1.0,
+   "ref_only_voxels": 2202,
+   "solids_only_voxels_not_in_ref": 0,
+   "n_IfcSpace_voxels": 12336,
+   "n_IfcOpeningElement_voxels": 3236,
+   "space_voxels_in_ref": 12336,
+   "opening_voxels_in_ref": 3236
+  },
+  "class_voxels": {
+   "beam": 231,
+   "door": 271,
+   "other": 10026,
+   "stair": 304,
+   "slab": 13206,
+   "wall": 6972,
+   "window": 855
+  },
+  "total_ref_voxels": 28294,
+  "doors": [
+   {
+    "name": "Innentuer-1",
+    "door_voxels": 45,
+    "opening_cells_band": 75,
+    "blocked_asbuilt": 1.0,
+    "blocked_doors_removed": 0.667,
+    "opening_size_m": [
+     0.75,
+     1.25,
+     2.25
+    ]
+   },
+   {
+    "name": "Innentuer-2",
+    "door_voxels": 36,
+    "opening_cells_band": 60,
+    "blocked_asbuilt": 1.0,
+    "blocked_doors_removed": 0.667,
+    "opening_size_m": [
+     1.0,
+     0.75,
+     2.25
+    ]
+   },
+   {
+    "name": "Innentuer-3",
+    "door_voxels": 45,
+    "opening_cells_band": 75,
+    "blocked_asbuilt": 1.0,
+    "blocked_doors_removed": 0.667,
+    "opening_size_m": [
+     1.25,
+     0.75,
+     2.25
+    ]
+   },
+   {
+    "name": "Haustuer",
+    "door_voxels": 45,
+    "opening_cells_band": 75,
+    "blocked_asbuilt": 1.0,
+    "blocked_doors_removed": 0.667,
+    "opening_size_m": [
+     0.75,
+     1.25,
+     2.25
+    ]
+   },
+   {
+    "name": "Terrassentuer",
+    "door_voxels": 100,
+    "opening_cells_band": 135,
+    "blocked_asbuilt": 1.0,
+    "blocked_doors_removed": 0.659,
+    "opening_size_m": [
+     2.25,
+     0.75,
+     2.75
+    ]
+   }
+  ],
+  "window_voxels": 855,
+  "slab_openings": [
+   {
+    "slab": "Slab-033",
+    "plan_cells": 288,
+    "area_m2": 18.0,
+    "free_fraction_at_slab_level": 0.0
+   }
+  ],
+  "wall_thickness_m": {
+   "n": 26,
+   "min": 0.24,
+   "median": 0.3,
+   "max": 0.3,
+   "n_below_pitch": 10
+  },
+  "connectivity": [
+   {
+    "floor": 0,
+    "asbuilt": {
+     "n_interior_components_ge2m2": 6,
+     "largest_m2": 20.2,
+     "fire_room_component": {
+      "r6": 6,
+      "r7": 7,
+      "r2": 2,
+      "r5": 5
+     },
+     "fire_rooms_sharing_component": false,
+     "fire_room_component_area_m2": {
+      "r6": 20.2,
+      "r7": 18.6,
+      "r2": 13.8,
+      "r5": 10.8
+     }
+    },
+    "doors_open": {
+     "n_interior_components_ge2m2": 6,
+     "largest_m2": 20.2,
+     "fire_room_component": {
+      "r6": 9,
+      "r7": 12,
+      "r2": 3,
+      "r5": 7
+     },
+     "fire_rooms_sharing_component": false,
+     "fire_room_component_area_m2": {
+      "r6": 20.2,
+      "r7": 18.6,
+      "r2": 13.8,
+      "r5": 10.8
+     }
+    }
+   },
+   {
+    "floor": 1,
+    "asbuilt": {
+     "n_interior_components_ge2m2": 1,
+     "largest_m2": 51.2,
+     "fire_room_component": {
+      "r2": 2
+     },
+     "fire_rooms_sharing_component": false,
+     "fire_room_component_area_m2": {
+      "r2": 51.2
+     }
+    },
+    "doors_open": {
+     "n_interior_components_ge2m2": 1,
+     "largest_m2": 51.2,
+     "fire_room_component": {
+      "r2": 2
+     },
+     "fire_rooms_sharing_component": false,
+     "fire_room_component_area_m2": {
+      "r2": 51.2
+     }
+    }
+   }
+  ],
+  "doors_open_voxels_removed": 271
+ }
+}

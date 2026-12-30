@@ -1,0 +1,83 @@
+{
+ "levels": {
+  "sgi_soundtunnel_w00": {
+   "dx": 0.6,
+   "ijk": [
+    233,
+    17,
+    13
+   ],
+   "cells": 51493,
+   "Dstar_dx": 5.1,
+   "maxT": 1455.0,
+   "Tceil_60_180": 819.6,
+   "hazfrac": 63.5,
+   "n_frames": 73
+  },
+  "sgi_soundtunnel_conv04": {
+   "dx": 0.4,
+   "ijk": [
+    350,
+    25,
+    20
+   ],
+   "cells": 175000,
+   "Dstar_dx": 7.6,
+   "maxT": 1502.0,
+   "Tceil_60_180": 874.5,
+   "hazfrac": 63.0,
+   "n_frames": 73,
+   "IoU_vs_coarser": 0.898
+  },
+  "sgi_soundtunnel_conv03": {
+   "dx": 0.3,
+   "ijk": [
+    468,
+    33,
+    27
+   ],
+   "cells": 416988,
+   "Dstar_dx": 10.2,
+   "maxT": 1528.0,
+   "Tceil_60_180": 911.3,
+   "hazfrac": 61.6,
+   "n_frames": 73,
+   "IoU_vs_coarser": 0.92
+  }
+ },
+ "definitions": "Three-level grid-convergence study of the FDS tunnel reference (R2 comment 3).\nLevels: dx=0.6 (w00), 0.4 (conv04), 0.3 (conv03) m, same case (no ventilation).\nExplicitly defined quantities (all computed here, no legacy definitions):\n  maxT       : domain maximum gas temperature over the run (PBY=5 slice)\n  Tceil      : ceiling-jet temperature (DEVC T_xxx at z=7.4 m), mean over 60-180 s and\n               over the 13 stations  -> scalar for Richardson extrapolation / GCI\n  hazfrac    : time-averaged fraction of high-risk cells (soot grade>=HIRISK) on the\n               32x8 evaluation grid over the evaluation window (frames >= 30 %)\n  IoU(prev)  : overlap of the high-risk mask with the next-coarser level (time-averaged),\n               i.e. how much the *hazard region the surrogate is scored against* moves\nOutputs validation/mesh_convergence3.json and docs/eacfm/figs/fig_mesh3.png",
+ "Dstar": {
+  "peak_HRR_total_MW": 442.9,
+  "Dstar_total_m": 10.99,
+  "HRR_per_10m_section_MW": 18.0,
+  "Dstar_section_m": 3.05,
+  "Dstar_dx_section": {
+   "sgi_soundtunnel_w00": 5.1,
+   "sgi_soundtunnel_conv04": 7.6,
+   "sgi_soundtunnel_conv03": 10.2
+  },
+  "Dstar_dx_total": {
+   "sgi_soundtunnel_w00": 18.3,
+   "sgi_soundtunnel_conv04": 27.5,
+   "sgi_soundtunnel_conv03": 36.6
+  }
+ },
+ "richardson_Tceil": {
+  "p": 0.16,
+  "f_ext": 1674.3,
+  "rel_err_fine_vs_ext_pct": 45.57,
+  "GCI_fine_pct": 104.66
+ },
+ "richardson_maxT": {
+  "p": 0.71,
+  "f_ext": 1642.2,
+  "rel_err_fine_vs_ext_pct": 6.95,
+  "GCI_fine_pct": 9.34
+ },
+ "richardson_hazfrac": {
+  "p": 6.6,
+  "f_ext": 61.4,
+  "rel_err_fine_vs_ext_pct": 0.4,
+  "GCI_fine_pct": 0.5
+ }
+}

@@ -1,0 +1,3756 @@
+{
+ "Institute": {
+  "schema": "IFC4",
+  "grid": [
+   177,
+   77,
+   62
+  ],
+  "origin": [
+   -0.125,
+   -0.125,
+   -0.125
+  ],
+  "n_products_with_geometry": 1071,
+  "solids_kept": {
+   "IfcFurnishingElement": 253,
+   "IfcSlab": 26,
+   "IfcWallStandardCase": 121,
+   "IfcStair": 4,
+   "IfcRailing": 12,
+   "IfcColumn": 2
+  },
+  "exterior_doors": [
+   "T\u00fcr-019"
+  ],
+  "interior_doors": [
+   "T\u00fcr-014",
+   "T\u00fcr-015",
+   "T\u00fcr-016",
+   "T\u00fcr-016",
+   "T\u00fcr-016",
+   "T\u00fcr-016",
+   "T\u00fcr-002",
+   "T\u00fcr-004",
+   "T\u00fcr-005",
+   "T\u00fcr-005",
+   "T\u00fcr-005",
+   "T\u00fcr-012",
+   "T\u00fcr-013",
+   "T\u00fcr-018",
+   "T\u00fcr-017",
+   "T\u00fcr-018",
+   "T\u00fcr-002",
+   "T\u00fcr-003",
+   "T\u00fcr-004",
+   "T\u00fcr-005",
+   "T\u00fcr-014",
+   "T\u00fcr-015",
+   "T\u00fcr-016",
+   "T\u00fcr-008",
+   "T\u00fcr-009",
+   "T\u00fcr-010",
+   "T\u00fcr-011",
+   "T\u00fcr-012",
+   "T\u00fcr-013",
+   "T\u00fcr-006",
+   "T\u00fcr-007",
+   "T\u00fcr-017",
+   "T\u00fcr-018",
+   "T\u00fcr-014",
+   "T\u00fcr-015",
+   "T\u00fcr-016",
+   "T\u00fcr-016",
+   "T\u00fcr-016",
+   "T\u00fcr-016",
+   "T\u00fcr-008",
+   "T\u00fcr-009",
+   "T\u00fcr-010",
+   "T\u00fcr-011",
+   "T\u00fcr-012",
+   "T\u00fcr-013",
+   "T\u00fcr-002",
+   "T\u00fcr-004",
+   "T\u00fcr-005",
+   "T\u00fcr-005",
+   "T\u00fcr-005",
+   "T\u00fcr-005",
+   "T\u00fcr-005",
+   "T\u00fcr-019",
+   "T\u00fcr-017",
+   "T\u00fcr-018",
+   "T\u00fcr-014",
+   "T\u00fcr-015",
+   "Tuer-016",
+   "T\u00fcr-016",
+   "T\u00fcr-016",
+   "Tuer-016",
+   "T\u00fcr-008",
+   "T\u00fcr-009",
+   "T\u00fcr-010",
+   "T\u00fcr-011",
+   "T\u00fcr-012",
+   "T\u00fcr-013",
+   "T\u00fcr-002",
+   "T\u00fcr-004",
+   "T\u00fcr-005",
+   "T\u00fcr-005",
+   "T\u00fcr-005",
+   "T\u00fcr-005",
+   "T\u00fcr-005",
+   "T\u00fcr-017",
+   "T\u00fcr-018"
+  ],
+  "n_windows_closed": 206,
+  "doors_without_opening": [],
+  "wall_thickness_m": {
+   "n_walls": 121,
+   "min": 0.2,
+   "median": 0.3,
+   "max": 0.3,
+   "n_thinner_than_pitch": 54
+  },
+  "storeys": [
+   [
+    "Keller",
+    0.3
+   ],
+   [
+    "Erdgeschoss",
+    3.3
+   ],
+   [
+    "1. Obergeschoss",
+    6.3
+   ],
+   [
+    "2. Obergeschoss",
+    9.3
+   ],
+   [
+    "Dachgeschoss",
+    12.3
+   ]
+  ],
+  "floors_used": [
+   [
+    "Keller",
+    0.38
+   ],
+   [
+    "Erdgeschoss",
+    3.38
+   ],
+   [
+    "1. Obergeschoss",
+    6.38
+   ],
+   [
+    "2. Obergeschoss",
+    9.38
+   ],
+   [
+    "Dachgeschoss",
+    12.38
+   ]
+  ],
+  "rooms": [
+   {
+    "floor": 0,
+    "storey": "Keller",
+    "n_interior_components_ge8m2": 15,
+    "n_non_corridor": 13,
+    "candidates": [
+     [
+      3,
+      30.2,
+      9.86,
+      "Flur Keller West"
+     ],
+     [
+      4,
+      9.8,
+      1.7,
+      "Labor K5"
+     ],
+     [
+      8,
+      10.8,
+      1.55,
+      "Labor K4"
+     ],
+     [
+      15,
+      10.8,
+      1.55,
+      "Labor K3"
+     ],
+     [
+      17,
+      10.8,
+      1.55,
+      "Labor K2"
+     ],
+     [
+      20,
+      23.5,
+      1.35,
+      "Technikraum I"
+     ],
+     [
+      21,
+      10.8,
+      1.55,
+      "Labor K1"
+     ],
+     [
+      22,
+      10.8,
+      1.55,
+      "WC Damen"
+     ],
+     [
+      23,
+      24.1,
+      1.35,
+      "Technikraum II"
+     ],
+     [
+      24,
+      31.6,
+      1.33,
+      "Flur Keller Treppe"
+     ],
+     [
+      25,
+      23.5,
+      1.35,
+      "Technikraum III"
+     ],
+     [
+      26,
+      10.8,
+      1.55,
+      "WC Herren"
+     ],
+     [
+      27,
+      9.2,
+      3.0,
+      "Flur Keller Ost"
+     ],
+     [
+      28,
+      10.8,
+      1.55,
+      "Technikraum IV"
+     ],
+     [
+      29,
+      102.9,
+      1.02,
+      "Seminarraum"
+     ]
+    ],
+    "chosen": [
+     [
+      29,
+      102.9,
+      "Seminarraum"
+     ],
+     [
+      4,
+      9.8,
+      "Labor K5"
+     ]
+    ]
+   },
+   {
+    "floor": 1,
+    "storey": "Erdgeschoss",
+    "n_interior_components_ge8m2": 16,
+    "n_non_corridor": 14,
+    "candidates": [
+     [
+      3,
+      29.9,
+      9.86,
+      "Flur EG West"
+     ],
+     [
+      4,
+      19.5,
+      1.29,
+      "Buero Obermeier"
+     ],
+     [
+      5,
+      13.4,
+      1.64,
+      "Labor I"
+     ],
+     [
+      6,
+      21.9,
+      2.19,
+      "Buero Studenten III"
+     ],
+     [
+      7,
+      11.6,
+      1.64,
+      "Labor II"
+     ],
+     [
+      8,
+      9.2,
+      1.55,
+      "Buero Hausmeister"
+     ],
+     [
+      9,
+      10.8,
+      1.55,
+      "WC Damen"
+     ],
+     [
+      10,
+      64.1,
+      2.57,
+      "Flur EG Eingang"
+     ],
+     [
+      11,
+      25.8,
+      2.06,
+      "Buero Studenten I"
+     ],
+     [
+      12,
+      10.8,
+      1.55,
+      "WC Herren"
+     ],
+     [
+      13,
+      29.9,
+      9.86,
+      "Flur EG Ost"
+     ],
+     [
+      14,
+      9.1,
+      1.55,
+      "Buero Maier"
+     ],
+     [
+      15,
+      8.9,
+      1.55,
+      "Buero Meyer"
+     ],
+     [
+      16,
+      24.6,
+      2.0,
+      "Buero Studenten II"
+     ],
+     [
+      17,
+      8.6,
+      1.55,
+      "Buero Mayer"
+     ],
+     [
+      18,
+      8.9,
+      1.55,
+      "Buero Meyr"
+     ]
+    ],
+    "chosen": [
+     [
+      10,
+      64.1,
+      "Flur EG Eingang"
+     ],
+     [
+      4,
+      19.5,
+      "Buero Obermeier"
+     ]
+    ]
+   },
+   {
+    "floor": 2,
+    "storey": "1. Obergeschoss",
+    "n_interior_components_ge8m2": 20,
+    "n_non_corridor": 18,
+    "candidates": [
+     [
+      2,
+      17.8,
+      1.29,
+      "Buero Obermueller"
+     ],
+     [
+      3,
+      29.9,
+      9.86,
+      "Flur 1.OG West"
+     ],
+     [
+      5,
+      8.9,
+      1.55,
+      "Buero Mueller II"
+     ],
+     [
+      6,
+      18.2,
+      1.35,
+      "Buero Mueller VI + VII"
+     ],
+     [
+      7,
+      8.9,
+      1.55,
+      "Buero MuellerIII"
+     ],
+     [
+      8,
+      8.9,
+      1.55,
+      "Buero Mueller IV"
+     ],
+     [
+      9,
+      19.3,
+      1.35,
+      "Buero Mueller VIII + IX"
+     ],
+     [
+      10,
+      8.6,
+      1.55,
+      "Buero Mueller V"
+     ],
+     [
+      11,
+      10.8,
+      1.55,
+      "WC Damen"
+     ],
+     [
+      12,
+      19.6,
+      1.35,
+      "Buero Oberschmitt"
+     ],
+     [
+      13,
+      30.5,
+      1.29,
+      "Flur 1.OG Treppe"
+     ],
+     [
+      14,
+      8.9,
+      1.55,
+      "Buero Schmitt II"
+     ],
+     [
+      15,
+      10.8,
+      1.55,
+      "WC Herren"
+     ],
+     [
+      16,
+      29.9,
+      9.86,
+      "Flur 1.OG Ost"
+     ],
+     [
+      17,
+      20.4,
+      1.35,
+      "Buero IL Sekr."
+     ],
+     [
+      18,
+      8.6,
+      1.55,
+      "Buero Schmitt I"
+     ],
+     [
+      19,
+      8.9,
+      1.55,
+      "Buero Schmidt"
+     ],
+     [
+      20,
+      28.6,
+      2.0,
+      "Buero IL"
+     ],
+     [
+      21,
+      8.9,
+      1.55,
+      "Buero Schmid"
+     ],
+     [
+      22,
+      8.9,
+      1.55,
+      "Buero Schmied I"
+     ]
+    ],
+    "chosen": [
+     [
+      13,
+      30.5,
+      "Flur 1.OG Treppe"
+     ],
+     [
+      2,
+      17.8,
+      "Buero Obermueller"
+     ]
+    ]
+   },
+   {
+    "floor": 3,
+    "storey": "2. Obergeschoss",
+    "n_interior_components_ge8m2": 22,
+    "n_non_corridor": 20,
+    "candidates": [
+     [
+      2,
+      18.6,
+      1.29,
+      "Buero"
+     ],
+     [
+      3,
+      29.9,
+      9.86,
+      "Flur 2.OG West"
+     ],
+     [
+      4,
+      8.1,
+      1.7,
+      "Buero"
+     ],
+     [
+      5,
+      8.9,
+      1.55,
+      "Buero"
+     ],
+     [
+      6,
+      19.7,
+      1.35,
+      "Buero"
+     ],
+     [
+      7,
+      9.6,
+      1.45,
+      "Buero"
+     ],
+     [
+      8,
+      8.9,
+      1.55,
+      "Buero"
+     ],
+     [
+      9,
+      19.7,
+      1.35,
+      "Buero"
+     ],
+     [
+      10,
+      9.1,
+      1.55,
+      "Buero"
+     ],
+     [
+      11,
+      10.8,
+      1.55,
+      "WC Damen"
+     ],
+     [
+      12,
+      19.7,
+      1.35,
+      "Buero"
+     ],
+     [
+      13,
+      30.5,
+      1.29,
+      "Flur 2.OG Treppe"
+     ],
+     [
+      14,
+      19.6,
+      1.35,
+      "Buero"
+     ],
+     [
+      15,
+      10.8,
+      1.55,
+      "WC Herren"
+     ],
+     [
+      16,
+      29.9,
+      9.86,
+      "Flur 2.OG Ost"
+     ],
+     [
+      17,
+      8.6,
+      1.55,
+      "Buero"
+     ],
+     [
+      18,
+      18.2,
+      1.35,
+      "Buero"
+     ],
+     [
+      19,
+      8.8,
+      1.55,
+      "Buero"
+     ],
+     [
+      20,
+      8.9,
+      1.55,
+      "Buero"
+     ],
+     [
+      21,
+      17.8,
+      1.38,
+      "Buero"
+     ],
+     [
+      22,
+      8.9,
+      1.55,
+      "Buero"
+     ],
+     [
+      23,
+      8.2,
+      1.7,
+      "Buero"
+     ]
+    ],
+    "chosen": [
+     [
+      13,
+      30.5,
+      "Flur 2.OG Treppe"
+     ],
+     [
+      4,
+      8.1,
+      "Buero"
+     ]
+    ]
+   },
+   {
+    "floor": 4,
+    "storey": "Dachgeschoss",
+    "n_interior_components_ge8m2": 1,
+    "n_non_corridor": 1,
+    "candidates": [
+     [
+      3,
+      53.9,
+      2.05,
+      "Flur 3.OG Treppe"
+     ]
+    ],
+    "chosen": [
+     [
+      3,
+      53.9,
+      "Flur 3.OG Treppe"
+     ]
+    ]
+   }
+  ],
+  "voxels": {
+   "open": 202753,
+   "closed": 215943
+  },
+  "door_blockage": {
+   "open": [
+    {
+     "name": "T\u00fcr-014",
+     "blocked": 0.0
+    },
+    {
+     "name": "T\u00fcr-015",
+     "blocked": 0.0
+    },
+    {
+     "name": "T\u00fcr-016",
+     "blocked": 0.0
+    },
+    {
+     "name": "T\u00fcr-016",
+     "blocked": 0.0
+    },
+    {
+     "name": "T\u00fcr-016",
+     "blocked": 0.0
+    },
+    {
+     "name": "T\u00fcr-016",
+     "blocked": 0.0
+    },
+    {
+     "name": "T\u00fcr-002",
+     "blocked": 0.0
+    },
+    {
+     "name": "T\u00fcr-004",
+     "blocked": 0.0
+    },
+    {
+     "name": "T\u00fcr-005",
+     "blocked": 0.0
+    },
+    {
+     "name": "T\u00fcr-005",
+     "blocked": 0.0
+    },
+    {
+     "name": "T\u00fcr-005",
+     "blocked": 0.0
+    },
+    {
+     "name": "T\u00fcr-012",
+     "blocked": 0.0
+    },
+    {
+     "name": "T\u00fcr-013",
+     "blocked": 0.0
+    },
+    {
+     "name": "T\u00fcr-018",
+     "blocked": 0.0
+    },
+    {
+     "name": "T\u00fcr-017",
+     "blocked": 0.0
+    },
+    {
+     "name": "T\u00fcr-018",
+     "blocked": 0.0
+    },
+    {
+     "name": "T\u00fcr-019",
+     "blocked": 1.0
+    },
+    {
+     "name": "T\u00fcr-002",
+     "blocked": 0.0
+    },
+    {
+     "name": "T\u00fcr-003",
+     "blocked": 0.0
+    },
+    {
+     "name": "T\u00fcr-004",
+     "blocked": 0.0
+    },
+    {
+     "name": "T\u00fcr-005",
+     "blocked": 0.0
+    },
+    {
+     "name": "T\u00fcr-014",
+     "blocked": 0.0
+    },
+    {
+     "name": "T\u00fcr-015",
+     "blocked": 0.0
+    },
+    {
+     "name": "T\u00fcr-016",
+     "blocked": 0.0
+    },
+    {
+     "name": "T\u00fcr-008",
+     "blocked": 0.0
+    },
+    {
+     "name": "T\u00fcr-009",
+     "blocked": 0.0
+    },
+    {
+     "name": "T\u00fcr-010",
+     "blocked": 0.0
+    },
+    {
+     "name": "T\u00fcr-011",
+     "blocked": 0.0
+    },
+    {
+     "name": "T\u00fcr-012",
+     "blocked": 0.0
+    },
+    {
+     "name": "T\u00fcr-013",
+     "blocked": 0.0
+    },
+    {
+     "name": "T\u00fcr-006",
+     "blocked": 0.0
+    },
+    {
+     "name": "T\u00fcr-007",
+     "blocked": 0.0
+    },
+    {
+     "name": "T\u00fcr-017",
+     "blocked": 0.0
+    },
+    {
+     "name": "T\u00fcr-018",
+     "blocked": 0.0
+    },
+    {
+     "name": "T\u00fcr-014",
+     "blocked": 0.0
+    },
+    {
+     "name": "T\u00fcr-015",
+     "blocked": 0.0
+    },
+    {
+     "name": "T\u00fcr-016",
+     "blocked": 0.0
+    },
+    {
+     "name": "T\u00fcr-016",
+     "blocked": 0.0
+    },
+    {
+     "name": "T\u00fcr-016",
+     "blocked": 0.0
+    },
+    {
+     "name": "T\u00fcr-016",
+     "blocked": 0.0
+    },
+    {
+     "name": "T\u00fcr-008",
+     "blocked": 0.0
+    },
+    {
+     "name": "T\u00fcr-009",
+     "blocked": 0.0
+    },
+    {
+     "name": "T\u00fcr-010",
+     "blocked": 0.0
+    },
+    {
+     "name": "T\u00fcr-011",
+     "blocked": 0.0
+    },
+    {
+     "name": "T\u00fcr-012",
+     "blocked": 0.0
+    },
+    {
+     "name": "T\u00fcr-013",
+     "blocked": 0.0
+    },
+    {
+     "name": "T\u00fcr-002",
+     "blocked": 0.0
+    },
+    {
+     "name": "T\u00fcr-004",
+     "blocked": 0.0
+    },
+    {
+     "name": "T\u00fcr-005",
+     "blocked": 0.0
+    },
+    {
+     "name": "T\u00fcr-005",
+     "blocked": 0.0
+    },
+    {
+     "name": "T\u00fcr-005",
+     "blocked": 0.0
+    },
+    {
+     "name": "T\u00fcr-005",
+     "blocked": 0.0
+    },
+    {
+     "name": "T\u00fcr-005",
+     "blocked": 0.0
+    },
+    {
+     "name": "T\u00fcr-019",
+     "blocked": 0.0
+    },
+    {
+     "name": "T\u00fcr-017",
+     "blocked": 0.0
+    },
+    {
+     "name": "T\u00fcr-018",
+     "blocked": 0.0
+    },
+    {
+     "name": "T\u00fcr-014",
+     "blocked": 0.0
+    },
+    {
+     "name": "T\u00fcr-015",
+     "blocked": 0.0
+    },
+    {
+     "name": "Tuer-016",
+     "blocked": 0.0
+    },
+    {
+     "name": "T\u00fcr-016",
+     "blocked": 0.0
+    },
+    {
+     "name": "T\u00fcr-016",
+     "blocked": 0.0
+    },
+    {
+     "name": "Tuer-016",
+     "blocked": 0.0
+    },
+    {
+     "name": "T\u00fcr-008",
+     "blocked": 0.0
+    },
+    {
+     "name": "T\u00fcr-009",
+     "blocked": 0.0
+    },
+    {
+     "name": "T\u00fcr-010",
+     "blocked": 0.0
+    },
+    {
+     "name": "T\u00fcr-011",
+     "blocked": 0.0
+    },
+    {
+     "name": "T\u00fcr-012",
+     "blocked": 0.0
+    },
+    {
+     "name": "T\u00fcr-013",
+     "blocked": 0.0
+    },
+    {
+     "name": "T\u00fcr-002",
+     "blocked": 0.0
+    },
+    {
+     "name": "T\u00fcr-004",
+     "blocked": 0.0
+    },
+    {
+     "name": "T\u00fcr-005",
+     "blocked": 0.0
+    },
+    {
+     "name": "T\u00fcr-005",
+     "blocked": 0.0
+    },
+    {
+     "name": "T\u00fcr-005",
+     "blocked": 0.0
+    },
+    {
+     "name": "T\u00fcr-005",
+     "blocked": 0.0
+    },
+    {
+     "name": "T\u00fcr-005",
+     "blocked": 0.0
+    },
+    {
+     "name": "T\u00fcr-017",
+     "blocked": 0.0
+    },
+    {
+     "name": "T\u00fcr-018",
+     "blocked": 0.0
+    }
+   ],
+   "closed": [
+    {
+     "name": "T\u00fcr-014",
+     "blocked": 1.0
+    },
+    {
+     "name": "T\u00fcr-015",
+     "blocked": 1.0
+    },
+    {
+     "name": "T\u00fcr-016",
+     "blocked": 1.0
+    },
+    {
+     "name": "T\u00fcr-016",
+     "blocked": 1.0
+    },
+    {
+     "name": "T\u00fcr-016",
+     "blocked": 1.0
+    },
+    {
+     "name": "T\u00fcr-016",
+     "blocked": 1.0
+    },
+    {
+     "name": "T\u00fcr-002",
+     "blocked": 1.0
+    },
+    {
+     "name": "T\u00fcr-004",
+     "blocked": 1.0
+    },
+    {
+     "name": "T\u00fcr-005",
+     "blocked": 1.0
+    },
+    {
+     "name": "T\u00fcr-005",
+     "blocked": 1.0
+    },
+    {
+     "name": "T\u00fcr-005",
+     "blocked": 1.0
+    },
+    {
+     "name": "T\u00fcr-012",
+     "blocked": 1.0
+    },
+    {
+     "name": "T\u00fcr-013",
+     "blocked": 1.0
+    },
+    {
+     "name": "T\u00fcr-018",
+     "blocked": 1.0
+    },
+    {
+     "name": "T\u00fcr-017",
+     "blocked": 1.0
+    },
+    {
+     "name": "T\u00fcr-018",
+     "blocked": 1.0
+    },
+    {
+     "name": "T\u00fcr-019",
+     "blocked": 1.0
+    },
+    {
+     "name": "T\u00fcr-002",
+     "blocked": 1.0
+    },
+    {
+     "name": "T\u00fcr-003",
+     "blocked": 1.0
+    },
+    {
+     "name": "T\u00fcr-004",
+     "blocked": 1.0
+    },
+    {
+     "name": "T\u00fcr-005",
+     "blocked": 1.0
+    },
+    {
+     "name": "T\u00fcr-014",
+     "blocked": 1.0
+    },
+    {
+     "name": "T\u00fcr-015",
+     "blocked": 1.0
+    },
+    {
+     "name": "T\u00fcr-016",
+     "blocked": 1.0
+    },
+    {
+     "name": "T\u00fcr-008",
+     "blocked": 1.0
+    },
+    {
+     "name": "T\u00fcr-009",
+     "blocked": 1.0
+    },
+    {
+     "name": "T\u00fcr-010",
+     "blocked": 1.0
+    },
+    {
+     "name": "T\u00fcr-011",
+     "blocked": 1.0
+    },
+    {
+     "name": "T\u00fcr-012",
+     "blocked": 1.0
+    },
+    {
+     "name": "T\u00fcr-013",
+     "blocked": 1.0
+    },
+    {
+     "name": "T\u00fcr-006",
+     "blocked": 1.0
+    },
+    {
+     "name": "T\u00fcr-007",
+     "blocked": 1.0
+    },
+    {
+     "name": "T\u00fcr-017",
+     "blocked": 1.0
+    },
+    {
+     "name": "T\u00fcr-018",
+     "blocked": 1.0
+    },
+    {
+     "name": "T\u00fcr-014",
+     "blocked": 1.0
+    },
+    {
+     "name": "T\u00fcr-015",
+     "blocked": 1.0
+    },
+    {
+     "name": "T\u00fcr-016",
+     "blocked": 1.0
+    },
+    {
+     "name": "T\u00fcr-016",
+     "blocked": 1.0
+    },
+    {
+     "name": "T\u00fcr-016",
+     "blocked": 1.0
+    },
+    {
+     "name": "T\u00fcr-016",
+     "blocked": 1.0
+    },
+    {
+     "name": "T\u00fcr-008",
+     "blocked": 1.0
+    },
+    {
+     "name": "T\u00fcr-009",
+     "blocked": 1.0
+    },
+    {
+     "name": "T\u00fcr-010",
+     "blocked": 1.0
+    },
+    {
+     "name": "T\u00fcr-011",
+     "blocked": 1.0
+    },
+    {
+     "name": "T\u00fcr-012",
+     "blocked": 1.0
+    },
+    {
+     "name": "T\u00fcr-013",
+     "blocked": 1.0
+    },
+    {
+     "name": "T\u00fcr-002",
+     "blocked": 1.0
+    },
+    {
+     "name": "T\u00fcr-004",
+     "blocked": 1.0
+    },
+    {
+     "name": "T\u00fcr-005",
+     "blocked": 1.0
+    },
+    {
+     "name": "T\u00fcr-005",
+     "blocked": 1.0
+    },
+    {
+     "name": "T\u00fcr-005",
+     "blocked": 1.0
+    },
+    {
+     "name": "T\u00fcr-005",
+     "blocked": 1.0
+    },
+    {
+     "name": "T\u00fcr-005",
+     "blocked": 1.0
+    },
+    {
+     "name": "T\u00fcr-019",
+     "blocked": 1.0
+    },
+    {
+     "name": "T\u00fcr-017",
+     "blocked": 1.0
+    },
+    {
+     "name": "T\u00fcr-018",
+     "blocked": 1.0
+    },
+    {
+     "name": "T\u00fcr-014",
+     "blocked": 1.0
+    },
+    {
+     "name": "T\u00fcr-015",
+     "blocked": 1.0
+    },
+    {
+     "name": "Tuer-016",
+     "blocked": 1.0
+    },
+    {
+     "name": "T\u00fcr-016",
+     "blocked": 1.0
+    },
+    {
+     "name": "T\u00fcr-016",
+     "blocked": 1.0
+    },
+    {
+     "name": "Tuer-016",
+     "blocked": 1.0
+    },
+    {
+     "name": "T\u00fcr-008",
+     "blocked": 1.0
+    },
+    {
+     "name": "T\u00fcr-009",
+     "blocked": 1.0
+    },
+    {
+     "name": "T\u00fcr-010",
+     "blocked": 1.0
+    },
+    {
+     "name": "T\u00fcr-011",
+     "blocked": 1.0
+    },
+    {
+     "name": "T\u00fcr-012",
+     "blocked": 1.0
+    },
+    {
+     "name": "T\u00fcr-013",
+     "blocked": 1.0
+    },
+    {
+     "name": "T\u00fcr-002",
+     "blocked": 1.0
+    },
+    {
+     "name": "T\u00fcr-004",
+     "blocked": 1.0
+    },
+    {
+     "name": "T\u00fcr-005",
+     "blocked": 1.0
+    },
+    {
+     "name": "T\u00fcr-005",
+     "blocked": 1.0
+    },
+    {
+     "name": "T\u00fcr-005",
+     "blocked": 1.0
+    },
+    {
+     "name": "T\u00fcr-005",
+     "blocked": 1.0
+    },
+    {
+     "name": "T\u00fcr-005",
+     "blocked": 1.0
+    },
+    {
+     "name": "T\u00fcr-017",
+     "blocked": 1.0
+    },
+    {
+     "name": "T\u00fcr-018",
+     "blocked": 1.0
+    }
+   ]
+  },
+  "connectivity": {
+   "open": [
+    {
+     "floor": 0,
+     "fire_room_component": {
+      "r29": 2,
+      "r4": 2
+     },
+     "component_area_m2": {
+      "r29": 374.7,
+      "r4": 374.7
+     },
+     "connected_to_exterior": {
+      "r29": false,
+      "r4": false
+     },
+     "n_interior_components_ge2m2": 1,
+     "fire_rooms_mutually_connected": true
+    },
+    {
+     "floor": 1,
+     "fire_room_component": {
+      "r10": 2,
+      "r4": 2
+     },
+     "component_area_m2": {
+      "r10": 348.6,
+      "r4": 348.6
+     },
+     "connected_to_exterior": {
+      "r10": false,
+      "r4": false
+     },
+     "n_interior_components_ge2m2": 1,
+     "fire_rooms_mutually_connected": true
+    },
+    {
+     "floor": 2,
+     "fire_room_component": {
+      "r13": 2,
+      "r2": 2
+     },
+     "component_area_m2": {
+      "r13": 360.4,
+      "r2": 360.4
+     },
+     "connected_to_exterior": {
+      "r13": false,
+      "r2": false
+     },
+     "n_interior_components_ge2m2": 1,
+     "fire_rooms_mutually_connected": true
+    },
+    {
+     "floor": 3,
+     "fire_room_component": {
+      "r13": 2,
+      "r4": 2
+     },
+     "component_area_m2": {
+      "r13": 362.4,
+      "r4": 362.4
+     },
+     "connected_to_exterior": {
+      "r13": false,
+      "r4": false
+     },
+     "n_interior_components_ge2m2": 1,
+     "fire_rooms_mutually_connected": true
+    },
+    {
+     "floor": 4,
+     "fire_room_component": {
+      "r3": 3
+     },
+     "component_area_m2": {
+      "r3": 53.9
+     },
+     "connected_to_exterior": {
+      "r3": false
+     },
+     "n_interior_components_ge2m2": 1,
+     "fire_rooms_mutually_connected": false
+    }
+   ],
+   "closed": [
+    {
+     "floor": 0,
+     "fire_room_component": {
+      "r29": 22,
+      "r4": 4
+     },
+     "component_area_m2": {
+      "r29": 106.7,
+      "r4": 9.8
+     },
+     "connected_to_exterior": {
+      "r29": false,
+      "r4": false
+     },
+     "n_interior_components_ge2m2": 17,
+     "fire_rooms_mutually_connected": false
+    },
+    {
+     "floor": 1,
+     "fire_room_component": {
+      "r10": 10,
+      "r4": 4
+     },
+     "component_area_m2": {
+      "r10": 65.7,
+      "r4": 19.8
+     },
+     "connected_to_exterior": {
+      "r10": false,
+      "r4": false
+     },
+     "n_interior_components_ge2m2": 18,
+     "fire_rooms_mutually_connected": false
+    },
+    {
+     "floor": 2,
+     "fire_room_component": {
+      "r13": 13,
+      "r2": 2
+     },
+     "component_area_m2": {
+      "r13": 32.1,
+      "r2": 18.8
+     },
+     "connected_to_exterior": {
+      "r13": false,
+      "r2": false
+     },
+     "n_interior_components_ge2m2": 22,
+     "fire_rooms_mutually_connected": false
+    },
+    {
+     "floor": 3,
+     "fire_room_component": {
+      "r13": 13,
+      "r4": 4
+     },
+     "component_area_m2": {
+      "r13": 32.1,
+      "r4": 8.4
+     },
+     "connected_to_exterior": {
+      "r13": false,
+      "r4": false
+     },
+     "n_interior_components_ge2m2": 22,
+     "fire_rooms_mutually_connected": false
+    },
+    {
+     "floor": 4,
+     "fire_room_component": {
+      "r3": 3
+     },
+     "component_area_m2": {
+      "r3": 53.9
+     },
+     "connected_to_exterior": {
+      "r3": false
+     },
+     "n_interior_components_ge2m2": 1,
+     "fire_rooms_mutually_connected": false
+    }
+   ]
+  },
+  "dropped_floor": "Dachgeschoss (floor 4): head-height plane inside roof solids; 1 room / 2 cases removed"
+ },
+ "SmileyWest": {
+  "schema": "IFC4",
+  "grid": [
+   301,
+   44,
+   45
+  ],
+  "origin": [
+   -0.125,
+   -0.125,
+   -0.125
+  ],
+  "n_products_with_geometry": 1252,
+  "solids_kept": {
+   "IfcSlab": 120,
+   "IfcWallStandardCase": 270,
+   "IfcStair": 30,
+   "IfcColumn": 20,
+   "IfcWall": 11,
+   "IfcBeam": 10,
+   "IfcRailing": 120
+  },
+  "exterior_doors": [
+   "EG-Haustuer-05",
+   "EG-Terrasse-05-2",
+   "EG-Terrasse-05-1",
+   "EG-Haustuer-04",
+   "EG-Terrasse-04-2",
+   "EG-Terrasse-04-1",
+   "EG-Terrasse-03-2",
+   "EG-Terrasse-03-1",
+   "EG-Haustuer-03",
+   "EG-Haustuer-02",
+   "EG-Haustuer-01",
+   "EG-Terrasse-02-2",
+   "EG-Terrasse-02-1",
+   "EG-Terrasse-01-2",
+   "EG-Terrasse-01-1",
+   "EG-Haustuer-10",
+   "EG-Terrasse-10-2",
+   "EG-Terrasse-10-1",
+   "EG-Haustuer-09",
+   "EG-Terrasse-09-2",
+   "EG-Terrasse-09-1",
+   "EG-Terrasse-08-2",
+   "EG-Terrasse-08-1",
+   "EG-Haustuer-08",
+   "EG-Haustuer-07",
+   "EG-Haustuer-06",
+   "EG-Terrasse-07-2",
+   "EG-Terrasse-07-1",
+   "EG-Terrasse-06-2",
+   "EG-Terrasse-06-1",
+   "OG-1-Balkon-04-1",
+   "1OG-Balkon-4-2",
+   "OG-1-Balkon-03-1",
+   "1OG-Balkon-3-2",
+   "OG-1-Balkon-02-1",
+   "1OG-Balkon-2-2",
+   "OG-1-Balkon-01-1",
+   "1OG-Balkon-2-2",
+   "OG-1-Balkon-05-1",
+   "1OG-Balkon-5-2",
+   "1OG-Balkon-4-1",
+   "1OG-Balkon-4-2",
+   "1OG-Balkon-3-1",
+   "1OG-Balkon-3-2",
+   "1OG-Balkon-2-1",
+   "1OG-Balkon-2-2",
+   "OG-1-Balkon-06-1",
+   "1OG-Balkon-2-2",
+   "1OG-Balkon-5-1",
+   "1OG-Balkon-5-2",
+   "2OG-Balkon-5-1",
+   "2OG-Balkon-5-2",
+   "2OG-Balkon-4-1",
+   "2OG-Balkon-4-2",
+   "2OG-Balkon-3-1",
+   "2OG-Balkon-3-2",
+   "2OG-Balkon-2-1",
+   "2OG-Balkon-2-2",
+   "2OG-Balkon-1-1",
+   "2OG-Balkon-1-2",
+   "2OG-Balkon-5-1",
+   "2OG-Balkon-5-2",
+   "2OG-Balkon-4-1",
+   "2OG-Balkon-4-2",
+   "2OG-Balkon-3-1",
+   "2OG-Balkon-3-2",
+   "2OG-Balkon-2-1",
+   "2OG-Balkon-2-2",
+   "2OG-Balkon-1-1",
+   "2OG-Balkon-1-2"
+  ],
+  "interior_doors": [
+   "Keller-T\u00fcr-04-1",
+   "Keller-T\u00fcr-03-2",
+   "Keller-T\u00fcr-02-2",
+   "Keller-T\u00fcr-01-2",
+   "Keller-T\u00fcr-01-1",
+   "Keller-T\u00fcr-03-1",
+   "Keller-T\u00fcr-05-1",
+   "Keller-T\u00fcr-04-1",
+   "Keller-T\u00fcr-02-1",
+   "Keller-T\u00fcr-05-2",
+   "Keller-T\u00fcr-09-1",
+   "Keller-T\u00fcr-08-2",
+   "Keller-T\u00fcr-07-2",
+   "Keller-T\u00fcr-06-2",
+   "Keller-T\u00fcr-06-1",
+   "Keller-T\u00fcr-08-1",
+   "Keller-T\u00fcr-10-1",
+   "Keller-T\u00fcr-09-1",
+   "Keller-T\u00fcr-07-1",
+   "Keller-T\u00fcr-10-2",
+   "EG-T\u00fcr-05-1",
+   "EG-T\u00fcr-05-2",
+   "EG-T\u00fcr-04-1",
+   "EG-T\u00fcr-04-2",
+   "EG-T\u00fcr-02-1",
+   "EG-T\u00fcr-03-1",
+   "EG-T\u00fcr-03-2",
+   "EG-T\u00fcr-02-2",
+   "EG-T\u00fcr-01-2",
+   "EG-T\u00fcr-01-1",
+   "EG-T\u00fcr-10-1",
+   "EG-T\u00fcr-10-2",
+   "EG-T\u00fcr-09-1",
+   "EG-T\u00fcr-09-2",
+   "EG-T\u00fcr-07-1",
+   "EG-T\u00fcr-08-1",
+   "EG-T\u00fcr-08-2",
+   "EG-T\u00fcr-07-2",
+   "EG-T\u00fcr-06-2",
+   "EG-T\u00fcr-06-1",
+   "OG-1-T\u00fcr-03-1",
+   "OG-1-T\u00fcr-01-1",
+   "OG-1-T\u00fcr-02-1",
+   "OG-1-T\u00fcr-04-1",
+   "OG-1-T\u00fcr-03-2",
+   "OG-1-T\u00fcr-03-3",
+   "OG-1-T\u00fcr-02-2",
+   "OG-1-T\u00fcr-02-3",
+   "OG-1-T\u00fcr-01-2",
+   "OG-1-T\u00fcr-01-3",
+   "OG-1-T\u00fcr-04-2",
+   "OG-1-T\u00fcr-04-3",
+   "OG-1-T\u00fcr-05-2",
+   "OG-1-T\u00fcr-05-3",
+   "OG-1-T\u00fcr-05-1",
+   "OG-1-T\u00fcr-08-1",
+   "OG-1-T\u00fcr-06-1",
+   "OG-1-T\u00fcr-07-1",
+   "OG-1-T\u00fcr-09-1",
+   "OG-1-T\u00fcr-08-2",
+   "OG-1-T\u00fcr-08-3",
+   "OG-1-T\u00fcr-07-2",
+   "OG-1-T\u00fcr-07-3",
+   "OG-1-T\u00fcr-06-2",
+   "OG-1-T\u00fcr-06-3",
+   "OG-1-T\u00fcr-09-2",
+   "OG-1-T\u00fcr-09-3",
+   "OG-1-T\u00fcr-10-2",
+   "OG-1-T\u00fcr-10-3",
+   "OG-1-T\u00fcr-10-1",
+   "2OG-T\u00fcr-5-2",
+   "2OG-T\u00fcr-5-3",
+   "2OG-T\u00fcr-4-1",
+   "2OG-T\u00fcr-4-2",
+   "2OG-T\u00fcr-4-3",
+   "2OG-T\u00fcr-3-1",
+   "2OG-T\u00fcr-3-2",
+   "2OG-T\u00fcr-3-3",
+   "2OG-T\u00fcr-2-1",
+   "2OG-T\u00fcr-2-2",
+   "2OG-T\u00fcr-2-3",
+   "2OG-T\u00fcr-1-1",
+   "2OG-T\u00fcr-1-2",
+   "2OG-T\u00fcr-1-3",
+   "2OG-T\u00fcr-5-1",
+   "2OG-T\u00fcr-5-1",
+   "2OG-T\u00fcr-5-2",
+   "2OG-T\u00fcr-5-3",
+   "2OG-T\u00fcr-4-1",
+   "2OG-T\u00fcr-4-2",
+   "2OG-T\u00fcr-4-3",
+   "2OG-T\u00fcr-3-1",
+   "2OG-T\u00fcr-3-2",
+   "2OG-T\u00fcr-3-3",
+   "2OG-T\u00fcr-2-1",
+   "2OG-T\u00fcr-2-2",
+   "2OG-T\u00fcr-2-3",
+   "2OG-T\u00fcr-1-1",
+   "2OG-T\u00fcr-1-2",
+   "2OG-T\u00fcr-1-3"
+  ],
+  "n_windows_closed": 80,
+  "doors_without_opening": [],
+  "wall_thickness_m": {
+   "n_walls": 281,
+   "min": 0.089,
+   "median": 0.2,
+   "max": 0.25,
+   "n_thinner_than_pitch": 215
+  },
+  "storeys": [
+   [
+    "KG",
+    0.25
+   ],
+   [
+    "EG",
+    2.81
+   ],
+   [
+    "1.OG",
+    5.59
+   ],
+   [
+    "2.OG",
+    8.29
+   ],
+   [
+    "Dach",
+    10.99
+   ]
+  ],
+  "floors_used": [
+   [
+    "KG",
+    0.38
+   ],
+   [
+    "EG",
+    2.88
+   ],
+   [
+    "1.OG",
+    5.62
+   ],
+   [
+    "2.OG",
+    8.38
+   ]
+  ],
+  "rooms": [
+   {
+    "floor": 0,
+    "storey": "KG",
+    "n_interior_components_ge8m2": 10,
+    "n_non_corridor": 10,
+    "candidates": [
+     [
+      3,
+      26.7,
+      1.69,
+      "KELLERRAUM-01-1"
+     ],
+     [
+      6,
+      26.7,
+      1.69,
+      "KELLERRAUM-02-1"
+     ],
+     [
+      9,
+      26.7,
+      1.69,
+      "KELLERRAUM-03-1"
+     ],
+     [
+      12,
+      26.7,
+      1.69,
+      "KELLERRAUM-04-1"
+     ],
+     [
+      15,
+      26.7,
+      1.69,
+      "KELLERRAUM-05-1"
+     ],
+     [
+      18,
+      26.7,
+      1.69,
+      "KELLERRAUM-06-1"
+     ],
+     [
+      21,
+      26.7,
+      1.69,
+      "KELLERRAUM-07-1"
+     ],
+     [
+      24,
+      26.7,
+      1.69,
+      "KELLERRAUM-08-1"
+     ],
+     [
+      27,
+      26.7,
+      1.69,
+      "KELLERRAUM-09-1"
+     ],
+     [
+      30,
+      26.7,
+      1.69,
+      "KELLERRAUM-10-1"
+     ]
+    ],
+    "chosen": [
+     [
+      3,
+      26.7,
+      "KELLERRAUM-01-1"
+     ],
+     [
+      30,
+      26.7,
+      "KELLERRAUM-10-1"
+     ]
+    ]
+   },
+   {
+    "floor": 1,
+    "storey": "EG",
+    "n_interior_components_ge8m2": 10,
+    "n_non_corridor": 10,
+    "candidates": [
+     [
+      3,
+      30.0,
+      1.08,
+      "WOHNEN / KOCHEN-01-1"
+     ],
+     [
+      7,
+      30.0,
+      1.08,
+      "WOHNEN / KOCHEN-02-1"
+     ],
+     [
+      11,
+      30.1,
+      1.08,
+      "WOHNEN / KOCHEN-03-1"
+     ],
+     [
+      15,
+      30.0,
+      1.08,
+      "WOHNEN / KOCHEN-04-1"
+     ],
+     [
+      19,
+      30.0,
+      1.08,
+      "WOHNEN / KOCHEN-05-1"
+     ],
+     [
+      23,
+      30.0,
+      1.08,
+      "WOHNEN / KOCHEN-06-1"
+     ],
+     [
+      27,
+      30.0,
+      1.08,
+      "WOHNEN / KOCHEN-07-1"
+     ],
+     [
+      31,
+      30.1,
+      1.08,
+      "WOHNEN / KOCHEN-08-1"
+     ],
+     [
+      35,
+      30.0,
+      1.08,
+      "WOHNEN / KOCHEN-09-1"
+     ],
+     [
+      39,
+      30.0,
+      1.08,
+      "WOHNEN / KOCHEN-5-1"
+     ]
+    ],
+    "chosen": [
+     [
+      11,
+      30.1,
+      "WOHNEN / KOCHEN-03-1"
+     ],
+     [
+      39,
+      30.0,
+      "WOHNEN / KOCHEN-5-1"
+     ]
+    ]
+   },
+   {
+    "floor": 2,
+    "storey": "1.OG",
+    "n_interior_components_ge8m2": 20,
+    "n_non_corridor": 20,
+    "candidates": [
+     [
+      3,
+      12.4,
+      1.23,
+      "ZIMMER-1-1"
+     ],
+     [
+      5,
+      12.4,
+      1.23,
+      "ZIMMER-1-2"
+     ],
+     [
+      7,
+      12.4,
+      1.23,
+      "ZIMMER-2-1"
+     ],
+     [
+      9,
+      12.4,
+      1.23,
+      "ZIMMER-2-2"
+     ],
+     [
+      11,
+      12.4,
+      1.23,
+      "ZIMMER-3-1"
+     ],
+     [
+      13,
+      12.4,
+      1.23,
+      "ZIMMER-3-2"
+     ],
+     [
+      15,
+      12.4,
+      1.23,
+      "ZIMMER-4-1"
+     ],
+     [
+      17,
+      12.4,
+      1.23,
+      "ZIMMER-4-2"
+     ],
+     [
+      19,
+      12.4,
+      1.23,
+      "ZIMMER-5-1"
+     ],
+     [
+      21,
+      12.4,
+      1.23,
+      "ZIMMER-5-2"
+     ],
+     [
+      23,
+      12.4,
+      1.23,
+      "ZIMMER-1-1"
+     ],
+     [
+      25,
+      12.4,
+      1.23,
+      "ZIMMER-1-2"
+     ],
+     [
+      27,
+      12.4,
+      1.23,
+      "ZIMMER-2-1"
+     ],
+     [
+      29,
+      12.4,
+      1.23,
+      "ZIMMER-2-2"
+     ],
+     [
+      31,
+      12.4,
+      1.23,
+      "ZIMMER-3-1"
+     ],
+     [
+      33,
+      12.4,
+      1.23,
+      "ZIMMER-3-2"
+     ],
+     [
+      35,
+      12.4,
+      1.23,
+      "ZIMMER-4-1"
+     ],
+     [
+      37,
+      11.4,
+      1.33,
+      "ZIMMER-4-2"
+     ],
+     [
+      39,
+      12.4,
+      1.23,
+      "ZIMMER-5-1"
+     ],
+     [
+      41,
+      11.4,
+      1.33,
+      "ZIMMER-5-2"
+     ]
+    ],
+    "chosen": [
+     [
+      3,
+      12.4,
+      "ZIMMER-1-1"
+     ],
+     [
+      41,
+      11.4,
+      "ZIMMER-5-2"
+     ]
+    ]
+   },
+   {
+    "floor": 3,
+    "storey": "2.OG",
+    "n_interior_components_ge8m2": 30,
+    "n_non_corridor": 30,
+    "candidates": [
+     [
+      3,
+      8.1,
+      2.71,
+      "FLUR-1-4"
+     ],
+     [
+      4,
+      12.4,
+      1.23,
+      "ZIMMER-1-3"
+     ],
+     [
+      5,
+      12.4,
+      1.23,
+      "ZIMMER-1-4"
+     ],
+     [
+      7,
+      8.1,
+      2.71,
+      "FLUR-2-4"
+     ],
+     [
+      8,
+      12.4,
+      1.23,
+      "ZIMMER-2-3"
+     ],
+     [
+      9,
+      12.4,
+      1.23,
+      "ZIMMER-2-4"
+     ],
+     [
+      11,
+      8.1,
+      2.71,
+      "FLUR-3-4"
+     ],
+     [
+      12,
+      12.4,
+      1.23,
+      "ZIMMER-3-3"
+     ],
+     [
+      13,
+      12.4,
+      1.23,
+      "ZIMMER-3-4"
+     ],
+     [
+      15,
+      8.1,
+      2.71,
+      "FLUR-4-4"
+     ],
+     [
+      16,
+      12.4,
+      1.23,
+      "ZIMMER-4-3"
+     ],
+     [
+      17,
+      12.4,
+      1.23,
+      "ZIMMER-4-4"
+     ],
+     [
+      19,
+      8.1,
+      2.71,
+      "FLUR-5-4"
+     ],
+     [
+      20,
+      12.4,
+      1.23,
+      "ZIMMER-5-3"
+     ],
+     [
+      21,
+      12.4,
+      1.23,
+      "ZIMMER-5-4"
+     ],
+     [
+      23,
+      8.1,
+      2.71,
+      "FLUR-1-4"
+     ],
+     [
+      24,
+      12.4,
+      1.23,
+      "ZIMMER-1-3"
+     ],
+     [
+      25,
+      12.4,
+      1.23,
+      "ZIMMER-1-4"
+     ],
+     [
+      27,
+      8.1,
+      2.71,
+      "FLUR-2-4"
+     ],
+     [
+      28,
+      12.4,
+      1.23,
+      "ZIMMER-2-3"
+     ],
+     [
+      29,
+      12.4,
+      1.23,
+      "ZIMMER-2-4"
+     ],
+     [
+      31,
+      8.1,
+      2.71,
+      "FLUR-3-4"
+     ],
+     [
+      32,
+      12.4,
+      1.23,
+      "ZIMMER-3-3"
+     ],
+     [
+      33,
+      12.4,
+      1.23,
+      "ZIMMER-3-4"
+     ],
+     [
+      35,
+      8.1,
+      2.71,
+      "FLUR-4-4"
+     ],
+     [
+      36,
+      12.4,
+      1.23,
+      "ZIMMER-4-3"
+     ],
+     [
+      37,
+      11.4,
+      1.33,
+      "ZIMMER-4-4"
+     ],
+     [
+      39,
+      8.1,
+      2.71,
+      "FLUR-5-4"
+     ],
+     [
+      40,
+      12.4,
+      1.23,
+      "ZIMMER-5-3"
+     ],
+     [
+      41,
+      11.4,
+      1.33,
+      "ZIMMER-5-4"
+     ]
+    ],
+    "chosen": [
+     [
+      4,
+      12.4,
+      "ZIMMER-1-3"
+     ],
+     [
+      41,
+      11.4,
+      "ZIMMER-5-4"
+     ]
+    ]
+   }
+  ],
+  "voxels": {
+   "open": 180653,
+   "closed": 189400
+  },
+  "door_blockage": {
+   "open": [
+    {
+     "name": "Keller-T\u00fcr-04-1",
+     "blocked": 0.0
+    },
+    {
+     "name": "Keller-T\u00fcr-03-2",
+     "blocked": 0.0
+    },
+    {
+     "name": "Keller-T\u00fcr-02-2",
+     "blocked": 0.0
+    },
+    {
+     "name": "Keller-T\u00fcr-01-2",
+     "blocked": 0.0
+    },
+    {
+     "name": "Keller-T\u00fcr-01-1",
+     "blocked": 0.0
+    },
+    {
+     "name": "Keller-T\u00fcr-03-1",
+     "blocked": 0.0
+    },
+    {
+     "name": "Keller-T\u00fcr-05-1",
+     "blocked": 0.0
+    },
+    {
+     "name": "Keller-T\u00fcr-04-1",
+     "blocked": 0.0
+    },
+    {
+     "name": "Keller-T\u00fcr-02-1",
+     "blocked": 0.0
+    },
+    {
+     "name": "Keller-T\u00fcr-05-2",
+     "blocked": 0.0
+    },
+    {
+     "name": "Keller-T\u00fcr-09-1",
+     "blocked": 0.0
+    },
+    {
+     "name": "Keller-T\u00fcr-08-2",
+     "blocked": 0.0
+    },
+    {
+     "name": "Keller-T\u00fcr-07-2",
+     "blocked": 0.0
+    },
+    {
+     "name": "Keller-T\u00fcr-06-2",
+     "blocked": 0.0
+    },
+    {
+     "name": "Keller-T\u00fcr-06-1",
+     "blocked": 0.0
+    },
+    {
+     "name": "Keller-T\u00fcr-08-1",
+     "blocked": 0.0
+    },
+    {
+     "name": "Keller-T\u00fcr-10-1",
+     "blocked": 0.0
+    },
+    {
+     "name": "Keller-T\u00fcr-09-1",
+     "blocked": 0.0
+    },
+    {
+     "name": "Keller-T\u00fcr-07-1",
+     "blocked": 0.0
+    },
+    {
+     "name": "Keller-T\u00fcr-10-2",
+     "blocked": 0.0
+    },
+    {
+     "name": "EG-T\u00fcr-05-1",
+     "blocked": 0.0
+    },
+    {
+     "name": "EG-Haustuer-05",
+     "blocked": 1.0
+    },
+    {
+     "name": "EG-T\u00fcr-05-2",
+     "blocked": 0.0
+    },
+    {
+     "name": "EG-Terrasse-05-2",
+     "blocked": 1.0
+    },
+    {
+     "name": "EG-Terrasse-05-1",
+     "blocked": 1.0
+    },
+    {
+     "name": "EG-T\u00fcr-04-1",
+     "blocked": 0.0
+    },
+    {
+     "name": "EG-T\u00fcr-04-2",
+     "blocked": 0.0
+    },
+    {
+     "name": "EG-Haustuer-04",
+     "blocked": 1.0
+    },
+    {
+     "name": "EG-Terrasse-04-2",
+     "blocked": 1.0
+    },
+    {
+     "name": "EG-Terrasse-04-1",
+     "blocked": 1.0
+    },
+    {
+     "name": "EG-T\u00fcr-02-1",
+     "blocked": 0.0
+    },
+    {
+     "name": "EG-Terrasse-03-2",
+     "blocked": 1.0
+    },
+    {
+     "name": "EG-Terrasse-03-1",
+     "blocked": 1.0
+    },
+    {
+     "name": "EG-T\u00fcr-03-1",
+     "blocked": 0.0
+    },
+    {
+     "name": "EG-T\u00fcr-03-2",
+     "blocked": 0.0
+    },
+    {
+     "name": "EG-Haustuer-03",
+     "blocked": 1.0
+    },
+    {
+     "name": "EG-T\u00fcr-02-2",
+     "blocked": 0.0
+    },
+    {
+     "name": "EG-Haustuer-02",
+     "blocked": 1.0
+    },
+    {
+     "name": "EG-T\u00fcr-01-2",
+     "blocked": 0.0
+    },
+    {
+     "name": "EG-Haustuer-01",
+     "blocked": 1.0
+    },
+    {
+     "name": "EG-Terrasse-02-2",
+     "blocked": 1.0
+    },
+    {
+     "name": "EG-Terrasse-02-1",
+     "blocked": 1.0
+    },
+    {
+     "name": "EG-T\u00fcr-01-1",
+     "blocked": 0.0
+    },
+    {
+     "name": "EG-Terrasse-01-2",
+     "blocked": 1.0
+    },
+    {
+     "name": "EG-Terrasse-01-1",
+     "blocked": 1.0
+    },
+    {
+     "name": "EG-T\u00fcr-10-1",
+     "blocked": 0.0
+    },
+    {
+     "name": "EG-Haustuer-10",
+     "blocked": 1.0
+    },
+    {
+     "name": "EG-T\u00fcr-10-2",
+     "blocked": 0.0
+    },
+    {
+     "name": "EG-Terrasse-10-2",
+     "blocked": 1.0
+    },
+    {
+     "name": "EG-Terrasse-10-1",
+     "blocked": 1.0
+    },
+    {
+     "name": "EG-T\u00fcr-09-1",
+     "blocked": 0.0
+    },
+    {
+     "name": "EG-T\u00fcr-09-2",
+     "blocked": 0.0
+    },
+    {
+     "name": "EG-Haustuer-09",
+     "blocked": 1.0
+    },
+    {
+     "name": "EG-Terrasse-09-2",
+     "blocked": 1.0
+    },
+    {
+     "name": "EG-Terrasse-09-1",
+     "blocked": 1.0
+    },
+    {
+     "name": "EG-T\u00fcr-07-1",
+     "blocked": 0.0
+    },
+    {
+     "name": "EG-Terrasse-08-2",
+     "blocked": 1.0
+    },
+    {
+     "name": "EG-Terrasse-08-1",
+     "blocked": 1.0
+    },
+    {
+     "name": "EG-T\u00fcr-08-1",
+     "blocked": 0.0
+    },
+    {
+     "name": "EG-T\u00fcr-08-2",
+     "blocked": 0.0
+    },
+    {
+     "name": "EG-Haustuer-08",
+     "blocked": 1.0
+    },
+    {
+     "name": "EG-T\u00fcr-07-2",
+     "blocked": 0.0
+    },
+    {
+     "name": "EG-Haustuer-07",
+     "blocked": 1.0
+    },
+    {
+     "name": "EG-T\u00fcr-06-2",
+     "blocked": 0.0
+    },
+    {
+     "name": "EG-Haustuer-06",
+     "blocked": 1.0
+    },
+    {
+     "name": "EG-Terrasse-07-2",
+     "blocked": 1.0
+    },
+    {
+     "name": "EG-Terrasse-07-1",
+     "blocked": 1.0
+    },
+    {
+     "name": "EG-T\u00fcr-06-1",
+     "blocked": 0.0
+    },
+    {
+     "name": "EG-Terrasse-06-2",
+     "blocked": 1.0
+    },
+    {
+     "name": "EG-Terrasse-06-1",
+     "blocked": 1.0
+    },
+    {
+     "name": "OG-1-T\u00fcr-03-1",
+     "blocked": 0.0
+    },
+    {
+     "name": "OG-1-T\u00fcr-01-1",
+     "blocked": 0.0
+    },
+    {
+     "name": "OG-1-T\u00fcr-02-1",
+     "blocked": 0.0
+    },
+    {
+     "name": "OG-1-T\u00fcr-04-1",
+     "blocked": 0.0
+    },
+    {
+     "name": "OG-1-Balkon-04-1",
+     "blocked": 1.0
+    },
+    {
+     "name": "1OG-Balkon-4-2",
+     "blocked": 1.0
+    },
+    {
+     "name": "OG-1-Balkon-03-1",
+     "blocked": 1.0
+    },
+    {
+     "name": "1OG-Balkon-3-2",
+     "blocked": 1.0
+    },
+    {
+     "name": "OG-1-T\u00fcr-03-2",
+     "blocked": 0.0
+    },
+    {
+     "name": "OG-1-T\u00fcr-03-3",
+     "blocked": 0.0
+    },
+    {
+     "name": "OG-1-T\u00fcr-02-2",
+     "blocked": 0.0
+    },
+    {
+     "name": "OG-1-T\u00fcr-02-3",
+     "blocked": 0.0
+    },
+    {
+     "name": "OG-1-Balkon-02-1",
+     "blocked": 1.0
+    },
+    {
+     "name": "1OG-Balkon-2-2",
+     "blocked": 1.0
+    },
+    {
+     "name": "OG-1-Balkon-01-1",
+     "blocked": 1.0
+    },
+    {
+     "name": "1OG-Balkon-2-2",
+     "blocked": 1.0
+    },
+    {
+     "name": "OG-1-T\u00fcr-01-2",
+     "blocked": 0.0
+    },
+    {
+     "name": "OG-1-T\u00fcr-01-3",
+     "blocked": 0.0
+    },
+    {
+     "name": "OG-1-T\u00fcr-04-2",
+     "blocked": 0.0
+    },
+    {
+     "name": "OG-1-T\u00fcr-04-3",
+     "blocked": 0.0
+    },
+    {
+     "name": "OG-1-T\u00fcr-05-2",
+     "blocked": 0.0
+    },
+    {
+     "name": "OG-1-T\u00fcr-05-3",
+     "blocked": 0.0
+    },
+    {
+     "name": "OG-1-T\u00fcr-05-1",
+     "blocked": 0.0
+    },
+    {
+     "name": "OG-1-Balkon-05-1",
+     "blocked": 1.0
+    },
+    {
+     "name": "1OG-Balkon-5-2",
+     "blocked": 1.0
+    },
+    {
+     "name": "OG-1-T\u00fcr-08-1",
+     "blocked": 0.0
+    },
+    {
+     "name": "OG-1-T\u00fcr-06-1",
+     "blocked": 0.0
+    },
+    {
+     "name": "OG-1-T\u00fcr-07-1",
+     "blocked": 0.0
+    },
+    {
+     "name": "OG-1-T\u00fcr-09-1",
+     "blocked": 0.0
+    },
+    {
+     "name": "1OG-Balkon-4-1",
+     "blocked": 1.0
+    },
+    {
+     "name": "1OG-Balkon-4-2",
+     "blocked": 1.0
+    },
+    {
+     "name": "1OG-Balkon-3-1",
+     "blocked": 1.0
+    },
+    {
+     "name": "1OG-Balkon-3-2",
+     "blocked": 1.0
+    },
+    {
+     "name": "OG-1-T\u00fcr-08-2",
+     "blocked": 0.0
+    },
+    {
+     "name": "OG-1-T\u00fcr-08-3",
+     "blocked": 0.0
+    },
+    {
+     "name": "OG-1-T\u00fcr-07-2",
+     "blocked": 0.0
+    },
+    {
+     "name": "OG-1-T\u00fcr-07-3",
+     "blocked": 0.0
+    },
+    {
+     "name": "1OG-Balkon-2-1",
+     "blocked": 1.0
+    },
+    {
+     "name": "1OG-Balkon-2-2",
+     "blocked": 1.0
+    },
+    {
+     "name": "OG-1-Balkon-06-1",
+     "blocked": 1.0
+    },
+    {
+     "name": "1OG-Balkon-2-2",
+     "blocked": 1.0
+    },
+    {
+     "name": "OG-1-T\u00fcr-06-2",
+     "blocked": 0.0
+    },
+    {
+     "name": "OG-1-T\u00fcr-06-3",
+     "blocked": 0.0
+    },
+    {
+     "name": "OG-1-T\u00fcr-09-2",
+     "blocked": 0.0
+    },
+    {
+     "name": "OG-1-T\u00fcr-09-3",
+     "blocked": 0.0
+    },
+    {
+     "name": "OG-1-T\u00fcr-10-2",
+     "blocked": 0.0
+    },
+    {
+     "name": "OG-1-T\u00fcr-10-3",
+     "blocked": 0.0
+    },
+    {
+     "name": "OG-1-T\u00fcr-10-1",
+     "blocked": 0.0
+    },
+    {
+     "name": "1OG-Balkon-5-1",
+     "blocked": 1.0
+    },
+    {
+     "name": "1OG-Balkon-5-2",
+     "blocked": 1.0
+    },
+    {
+     "name": "2OG-T\u00fcr-5-2",
+     "blocked": 0.0
+    },
+    {
+     "name": "2OG-T\u00fcr-5-3",
+     "blocked": 0.0
+    },
+    {
+     "name": "2OG-T\u00fcr-4-1",
+     "blocked": 0.0
+    },
+    {
+     "name": "2OG-T\u00fcr-4-2",
+     "blocked": 0.0
+    },
+    {
+     "name": "2OG-T\u00fcr-4-3",
+     "blocked": 0.0
+    },
+    {
+     "name": "2OG-Balkon-5-1",
+     "blocked": 1.0
+    },
+    {
+     "name": "2OG-Balkon-5-2",
+     "blocked": 1.0
+    },
+    {
+     "name": "2OG-Balkon-4-1",
+     "blocked": 1.0
+    },
+    {
+     "name": "2OG-Balkon-4-2",
+     "blocked": 1.0
+    },
+    {
+     "name": "2OG-T\u00fcr-3-1",
+     "blocked": 0.0
+    },
+    {
+     "name": "2OG-T\u00fcr-3-2",
+     "blocked": 0.0
+    },
+    {
+     "name": "2OG-T\u00fcr-3-3",
+     "blocked": 0.0
+    },
+    {
+     "name": "2OG-Balkon-3-1",
+     "blocked": 1.0
+    },
+    {
+     "name": "2OG-Balkon-3-2",
+     "blocked": 1.0
+    },
+    {
+     "name": "2OG-Balkon-2-1",
+     "blocked": 1.0
+    },
+    {
+     "name": "2OG-Balkon-2-2",
+     "blocked": 1.0
+    },
+    {
+     "name": "2OG-T\u00fcr-2-1",
+     "blocked": 0.0
+    },
+    {
+     "name": "2OG-T\u00fcr-2-2",
+     "blocked": 0.0
+    },
+    {
+     "name": "2OG-T\u00fcr-2-3",
+     "blocked": 0.0
+    },
+    {
+     "name": "2OG-T\u00fcr-1-1",
+     "blocked": 0.0
+    },
+    {
+     "name": "2OG-T\u00fcr-1-2",
+     "blocked": 0.0
+    },
+    {
+     "name": "2OG-T\u00fcr-1-3",
+     "blocked": 0.0
+    },
+    {
+     "name": "2OG-Balkon-1-1",
+     "blocked": 1.0
+    },
+    {
+     "name": "2OG-Balkon-1-2",
+     "blocked": 1.0
+    },
+    {
+     "name": "2OG-T\u00fcr-5-1",
+     "blocked": 0.0
+    },
+    {
+     "name": "2OG-T\u00fcr-5-1",
+     "blocked": 0.0
+    },
+    {
+     "name": "2OG-T\u00fcr-5-2",
+     "blocked": 0.0
+    },
+    {
+     "name": "2OG-T\u00fcr-5-3",
+     "blocked": 0.0
+    },
+    {
+     "name": "2OG-T\u00fcr-4-1",
+     "blocked": 0.0
+    },
+    {
+     "name": "2OG-T\u00fcr-4-2",
+     "blocked": 0.0
+    },
+    {
+     "name": "2OG-T\u00fcr-4-3",
+     "blocked": 0.0
+    },
+    {
+     "name": "2OG-Balkon-5-1",
+     "blocked": 1.0
+    },
+    {
+     "name": "2OG-Balkon-5-2",
+     "blocked": 1.0
+    },
+    {
+     "name": "2OG-Balkon-4-1",
+     "blocked": 1.0
+    },
+    {
+     "name": "2OG-Balkon-4-2",
+     "blocked": 1.0
+    },
+    {
+     "name": "2OG-T\u00fcr-3-1",
+     "blocked": 0.0
+    },
+    {
+     "name": "2OG-T\u00fcr-3-2",
+     "blocked": 0.0
+    },
+    {
+     "name": "2OG-T\u00fcr-3-3",
+     "blocked": 0.0
+    },
+    {
+     "name": "2OG-Balkon-3-1",
+     "blocked": 1.0
+    },
+    {
+     "name": "2OG-Balkon-3-2",
+     "blocked": 1.0
+    },
+    {
+     "name": "2OG-Balkon-2-1",
+     "blocked": 1.0
+    },
+    {
+     "name": "2OG-Balkon-2-2",
+     "blocked": 1.0
+    },
+    {
+     "name": "2OG-T\u00fcr-2-1",
+     "blocked": 0.0
+    },
+    {
+     "name": "2OG-T\u00fcr-2-2",
+     "blocked": 0.0
+    },
+    {
+     "name": "2OG-T\u00fcr-2-3",
+     "blocked": 0.0
+    },
+    {
+     "name": "2OG-T\u00fcr-1-1",
+     "blocked": 0.0
+    },
+    {
+     "name": "2OG-T\u00fcr-1-2",
+     "blocked": 0.0
+    },
+    {
+     "name": "2OG-T\u00fcr-1-3",
+     "blocked": 0.0
+    },
+    {
+     "name": "2OG-Balkon-1-1",
+     "blocked": 1.0
+    },
+    {
+     "name": "2OG-Balkon-1-2",
+     "blocked": 1.0
+    }
+   ],
+   "closed": [
+    {
+     "name": "Keller-T\u00fcr-04-1",
+     "blocked": 1.0
+    },
+    {
+     "name": "Keller-T\u00fcr-03-2",
+     "blocked": 1.0
+    },
+    {
+     "name": "Keller-T\u00fcr-02-2",
+     "blocked": 1.0
+    },
+    {
+     "name": "Keller-T\u00fcr-01-2",
+     "blocked": 1.0
+    },
+    {
+     "name": "Keller-T\u00fcr-01-1",
+     "blocked": 1.0
+    },
+    {
+     "name": "Keller-T\u00fcr-03-1",
+     "blocked": 1.0
+    },
+    {
+     "name": "Keller-T\u00fcr-05-1",
+     "blocked": 1.0
+    },
+    {
+     "name": "Keller-T\u00fcr-04-1",
+     "blocked": 1.0
+    },
+    {
+     "name": "Keller-T\u00fcr-02-1",
+     "blocked": 1.0
+    },
+    {
+     "name": "Keller-T\u00fcr-05-2",
+     "blocked": 1.0
+    },
+    {
+     "name": "Keller-T\u00fcr-09-1",
+     "blocked": 1.0
+    },
+    {
+     "name": "Keller-T\u00fcr-08-2",
+     "blocked": 1.0
+    },
+    {
+     "name": "Keller-T\u00fcr-07-2",
+     "blocked": 1.0
+    },
+    {
+     "name": "Keller-T\u00fcr-06-2",
+     "blocked": 1.0
+    },
+    {
+     "name": "Keller-T\u00fcr-06-1",
+     "blocked": 1.0
+    },
+    {
+     "name": "Keller-T\u00fcr-08-1",
+     "blocked": 1.0
+    },
+    {
+     "name": "Keller-T\u00fcr-10-1",
+     "blocked": 1.0
+    },
+    {
+     "name": "Keller-T\u00fcr-09-1",
+     "blocked": 1.0
+    },
+    {
+     "name": "Keller-T\u00fcr-07-1",
+     "blocked": 1.0
+    },
+    {
+     "name": "Keller-T\u00fcr-10-2",
+     "blocked": 1.0
+    },
+    {
+     "name": "EG-T\u00fcr-05-1",
+     "blocked": 1.0
+    },
+    {
+     "name": "EG-Haustuer-05",
+     "blocked": 1.0
+    },
+    {
+     "name": "EG-T\u00fcr-05-2",
+     "blocked": 1.0
+    },
+    {
+     "name": "EG-Terrasse-05-2",
+     "blocked": 1.0
+    },
+    {
+     "name": "EG-Terrasse-05-1",
+     "blocked": 1.0
+    },
+    {
+     "name": "EG-T\u00fcr-04-1",
+     "blocked": 1.0
+    },
+    {
+     "name": "EG-T\u00fcr-04-2",
+     "blocked": 1.0
+    },
+    {
+     "name": "EG-Haustuer-04",
+     "blocked": 1.0
+    },
+    {
+     "name": "EG-Terrasse-04-2",
+     "blocked": 1.0
+    },
+    {
+     "name": "EG-Terrasse-04-1",
+     "blocked": 1.0
+    },
+    {
+     "name": "EG-T\u00fcr-02-1",
+     "blocked": 1.0
+    },
+    {
+     "name": "EG-Terrasse-03-2",
+     "blocked": 1.0
+    },
+    {
+     "name": "EG-Terrasse-03-1",
+     "blocked": 1.0
+    },
+    {
+     "name": "EG-T\u00fcr-03-1",
+     "blocked": 1.0
+    },
+    {
+     "name": "EG-T\u00fcr-03-2",
+     "blocked": 1.0
+    },
+    {
+     "name": "EG-Haustuer-03",
+     "blocked": 1.0
+    },
+    {
+     "name": "EG-T\u00fcr-02-2",
+     "blocked": 1.0
+    },
+    {
+     "name": "EG-Haustuer-02",
+     "blocked": 1.0
+    },
+    {
+     "name": "EG-T\u00fcr-01-2",
+     "blocked": 1.0
+    },
+    {
+     "name": "EG-Haustuer-01",
+     "blocked": 1.0
+    },
+    {
+     "name": "EG-Terrasse-02-2",
+     "blocked": 1.0
+    },
+    {
+     "name": "EG-Terrasse-02-1",
+     "blocked": 1.0
+    },
+    {
+     "name": "EG-T\u00fcr-01-1",
+     "blocked": 1.0
+    },
+    {
+     "name": "EG-Terrasse-01-2",
+     "blocked": 1.0
+    },
+    {
+     "name": "EG-Terrasse-01-1",
+     "blocked": 1.0
+    },
+    {
+     "name": "EG-T\u00fcr-10-1",
+     "blocked": 1.0
+    },
+    {
+     "name": "EG-Haustuer-10",
+     "blocked": 1.0
+    },
+    {
+     "name": "EG-T\u00fcr-10-2",
+     "blocked": 1.0
+    },
+    {
+     "name": "EG-Terrasse-10-2",
+     "blocked": 1.0
+    },
+    {
+     "name": "EG-Terrasse-10-1",
+     "blocked": 1.0
+    },
+    {
+     "name": "EG-T\u00fcr-09-1",
+     "blocked": 1.0
+    },
+    {
+     "name": "EG-T\u00fcr-09-2",
+     "blocked": 1.0
+    },
+    {
+     "name": "EG-Haustuer-09",
+     "blocked": 1.0
+    },
+    {
+     "name": "EG-Terrasse-09-2",
+     "blocked": 1.0
+    },
+    {
+     "name": "EG-Terrasse-09-1",
+     "blocked": 1.0
+    },
+    {
+     "name": "EG-T\u00fcr-07-1",
+     "blocked": 1.0
+    },
+    {
+     "name": "EG-Terrasse-08-2",
+     "blocked": 1.0
+    },
+    {
+     "name": "EG-Terrasse-08-1",
+     "blocked": 1.0
+    },
+    {
+     "name": "EG-T\u00fcr-08-1",
+     "blocked": 1.0
+    },
+    {
+     "name": "EG-T\u00fcr-08-2",
+     "blocked": 1.0
+    },
+    {
+     "name": "EG-Haustuer-08",
+     "blocked": 1.0
+    },
+    {
+     "name": "EG-T\u00fcr-07-2",
+     "blocked": 1.0
+    },
+    {
+     "name": "EG-Haustuer-07",
+     "blocked": 1.0
+    },
+    {
+     "name": "EG-T\u00fcr-06-2",
+     "blocked": 1.0
+    },
+    {
+     "name": "EG-Haustuer-06",
+     "blocked": 1.0
+    },
+    {
+     "name": "EG-Terrasse-07-2",
+     "blocked": 1.0
+    },
+    {
+     "name": "EG-Terrasse-07-1",
+     "blocked": 1.0
+    },
+    {
+     "name": "EG-T\u00fcr-06-1",
+     "blocked": 1.0
+    },
+    {
+     "name": "EG-Terrasse-06-2",
+     "blocked": 1.0
+    },
+    {
+     "name": "EG-Terrasse-06-1",
+     "blocked": 1.0
+    },
+    {
+     "name": "OG-1-T\u00fcr-03-1",
+     "blocked": 1.0
+    },
+    {
+     "name": "OG-1-T\u00fcr-01-1",
+     "blocked": 1.0
+    },
+    {
+     "name": "OG-1-T\u00fcr-02-1",
+     "blocked": 1.0
+    },
+    {
+     "name": "OG-1-T\u00fcr-04-1",
+     "blocked": 1.0
+    },
+    {
+     "name": "OG-1-Balkon-04-1",
+     "blocked": 1.0
+    },
+    {
+     "name": "1OG-Balkon-4-2",
+     "blocked": 1.0
+    },
+    {
+     "name": "OG-1-Balkon-03-1",
+     "blocked": 1.0
+    },
+    {
+     "name": "1OG-Balkon-3-2",
+     "blocked": 1.0
+    },
+    {
+     "name": "OG-1-T\u00fcr-03-2",
+     "blocked": 1.0
+    },
+    {
+     "name": "OG-1-T\u00fcr-03-3",
+     "blocked": 1.0
+    },
+    {
+     "name": "OG-1-T\u00fcr-02-2",
+     "blocked": 1.0
+    },
+    {
+     "name": "OG-1-T\u00fcr-02-3",
+     "blocked": 1.0
+    },
+    {
+     "name": "OG-1-Balkon-02-1",
+     "blocked": 1.0
+    },
+    {
+     "name": "1OG-Balkon-2-2",
+     "blocked": 1.0
+    },
+    {
+     "name": "OG-1-Balkon-01-1",
+     "blocked": 1.0
+    },
+    {
+     "name": "1OG-Balkon-2-2",
+     "blocked": 1.0
+    },
+    {
+     "name": "OG-1-T\u00fcr-01-2",
+     "blocked": 1.0
+    },
+    {
+     "name": "OG-1-T\u00fcr-01-3",
+     "blocked": 1.0
+    },
+    {
+     "name": "OG-1-T\u00fcr-04-2",
+     "blocked": 1.0
+    },
+    {
+     "name": "OG-1-T\u00fcr-04-3",
+     "blocked": 1.0
+    },
+    {
+     "name": "OG-1-T\u00fcr-05-2",
+     "blocked": 1.0
+    },
+    {
+     "name": "OG-1-T\u00fcr-05-3",
+     "blocked": 1.0
+    },
+    {
+     "name": "OG-1-T\u00fcr-05-1",
+     "blocked": 1.0
+    },
+    {
+     "name": "OG-1-Balkon-05-1",
+     "blocked": 1.0
+    },
+    {
+     "name": "1OG-Balkon-5-2",
+     "blocked": 1.0
+    },
+    {
+     "name": "OG-1-T\u00fcr-08-1",
+     "blocked": 1.0
+    },
+    {
+     "name": "OG-1-T\u00fcr-06-1",
+     "blocked": 1.0
+    },
+    {
+     "name": "OG-1-T\u00fcr-07-1",
+     "blocked": 1.0
+    },
+    {
+     "name": "OG-1-T\u00fcr-09-1",
+     "blocked": 1.0
+    },
+    {
+     "name": "1OG-Balkon-4-1",
+     "blocked": 1.0
+    },
+    {
+     "name": "1OG-Balkon-4-2",
+     "blocked": 1.0
+    },
+    {
+     "name": "1OG-Balkon-3-1",
+     "blocked": 1.0
+    },
+    {
+     "name": "1OG-Balkon-3-2",
+     "blocked": 1.0
+    },
+    {
+     "name": "OG-1-T\u00fcr-08-2",
+     "blocked": 1.0
+    },
+    {
+     "name": "OG-1-T\u00fcr-08-3",
+     "blocked": 1.0
+    },
+    {
+     "name": "OG-1-T\u00fcr-07-2",
+     "blocked": 1.0
+    },
+    {
+     "name": "OG-1-T\u00fcr-07-3",
+     "blocked": 1.0
+    },
+    {
+     "name": "1OG-Balkon-2-1",
+     "blocked": 1.0
+    },
+    {
+     "name": "1OG-Balkon-2-2",
+     "blocked": 1.0
+    },
+    {
+     "name": "OG-1-Balkon-06-1",
+     "blocked": 1.0
+    },
+    {
+     "name": "1OG-Balkon-2-2",
+     "blocked": 1.0
+    },
+    {
+     "name": "OG-1-T\u00fcr-06-2",
+     "blocked": 1.0
+    },
+    {
+     "name": "OG-1-T\u00fcr-06-3",
+     "blocked": 1.0
+    },
+    {
+     "name": "OG-1-T\u00fcr-09-2",
+     "blocked": 1.0
+    },
+    {
+     "name": "OG-1-T\u00fcr-09-3",
+     "blocked": 1.0
+    },
+    {
+     "name": "OG-1-T\u00fcr-10-2",
+     "blocked": 1.0
+    },
+    {
+     "name": "OG-1-T\u00fcr-10-3",
+     "blocked": 1.0
+    },
+    {
+     "name": "OG-1-T\u00fcr-10-1",
+     "blocked": 1.0
+    },
+    {
+     "name": "1OG-Balkon-5-1",
+     "blocked": 1.0
+    },
+    {
+     "name": "1OG-Balkon-5-2",
+     "blocked": 1.0
+    },
+    {
+     "name": "2OG-T\u00fcr-5-2",
+     "blocked": 1.0
+    },
+    {
+     "name": "2OG-T\u00fcr-5-3",
+     "blocked": 1.0
+    },
+    {
+     "name": "2OG-T\u00fcr-4-1",
+     "blocked": 1.0
+    },
+    {
+     "name": "2OG-T\u00fcr-4-2",
+     "blocked": 1.0
+    },
+    {
+     "name": "2OG-T\u00fcr-4-3",
+     "blocked": 1.0
+    },
+    {
+     "name": "2OG-Balkon-5-1",
+     "blocked": 1.0
+    },
+    {
+     "name": "2OG-Balkon-5-2",
+     "blocked": 1.0
+    },
+    {
+     "name": "2OG-Balkon-4-1",
+     "blocked": 1.0
+    },
+    {
+     "name": "2OG-Balkon-4-2",
+     "blocked": 1.0
+    },
+    {
+     "name": "2OG-T\u00fcr-3-1",
+     "blocked": 1.0
+    },
+    {
+     "name": "2OG-T\u00fcr-3-2",
+     "blocked": 1.0
+    },
+    {
+     "name": "2OG-T\u00fcr-3-3",
+     "blocked": 1.0
+    },
+    {
+     "name": "2OG-Balkon-3-1",
+     "blocked": 1.0
+    },
+    {
+     "name": "2OG-Balkon-3-2",
+     "blocked": 1.0
+    },
+    {
+     "name": "2OG-Balkon-2-1",
+     "blocked": 1.0
+    },
+    {
+     "name": "2OG-Balkon-2-2",
+     "blocked": 1.0
+    },
+    {
+     "name": "2OG-T\u00fcr-2-1",
+     "blocked": 1.0
+    },
+    {
+     "name": "2OG-T\u00fcr-2-2",
+     "blocked": 1.0
+    },
+    {
+     "name": "2OG-T\u00fcr-2-3",
+     "blocked": 1.0
+    },
+    {
+     "name": "2OG-T\u00fcr-1-1",
+     "blocked": 1.0
+    },
+    {
+     "name": "2OG-T\u00fcr-1-2",
+     "blocked": 1.0
+    },
+    {
+     "name": "2OG-T\u00fcr-1-3",
+     "blocked": 1.0
+    },
+    {
+     "name": "2OG-Balkon-1-1",
+     "blocked": 1.0
+    },
+    {
+     "name": "2OG-Balkon-1-2",
+     "blocked": 1.0
+    },
+    {
+     "name": "2OG-T\u00fcr-5-1",
+     "blocked": 1.0
+    },
+    {
+     "name": "2OG-T\u00fcr-5-1",
+     "blocked": 1.0
+    },
+    {
+     "name": "2OG-T\u00fcr-5-2",
+     "blocked": 1.0
+    },
+    {
+     "name": "2OG-T\u00fcr-5-3",
+     "blocked": 1.0
+    },
+    {
+     "name": "2OG-T\u00fcr-4-1",
+     "blocked": 1.0
+    },
+    {
+     "name": "2OG-T\u00fcr-4-2",
+     "blocked": 1.0
+    },
+    {
+     "name": "2OG-T\u00fcr-4-3",
+     "blocked": 1.0
+    },
+    {
+     "name": "2OG-Balkon-5-1",
+     "blocked": 1.0
+    },
+    {
+     "name": "2OG-Balkon-5-2",
+     "blocked": 1.0
+    },
+    {
+     "name": "2OG-Balkon-4-1",
+     "blocked": 1.0
+    },
+    {
+     "name": "2OG-Balkon-4-2",
+     "blocked": 1.0
+    },
+    {
+     "name": "2OG-T\u00fcr-3-1",
+     "blocked": 1.0
+    },
+    {
+     "name": "2OG-T\u00fcr-3-2",
+     "blocked": 1.0
+    },
+    {
+     "name": "2OG-T\u00fcr-3-3",
+     "blocked": 1.0
+    },
+    {
+     "name": "2OG-Balkon-3-1",
+     "blocked": 1.0
+    },
+    {
+     "name": "2OG-Balkon-3-2",
+     "blocked": 1.0
+    },
+    {
+     "name": "2OG-Balkon-2-1",
+     "blocked": 1.0
+    },
+    {
+     "name": "2OG-Balkon-2-2",
+     "blocked": 1.0
+    },
+    {
+     "name": "2OG-T\u00fcr-2-1",
+     "blocked": 1.0
+    },
+    {
+     "name": "2OG-T\u00fcr-2-2",
+     "blocked": 1.0
+    },
+    {
+     "name": "2OG-T\u00fcr-2-3",
+     "blocked": 1.0
+    },
+    {
+     "name": "2OG-T\u00fcr-1-1",
+     "blocked": 1.0
+    },
+    {
+     "name": "2OG-T\u00fcr-1-2",
+     "blocked": 1.0
+    },
+    {
+     "name": "2OG-T\u00fcr-1-3",
+     "blocked": 1.0
+    },
+    {
+     "name": "2OG-Balkon-1-1",
+     "blocked": 1.0
+    },
+    {
+     "name": "2OG-Balkon-1-2",
+     "blocked": 1.0
+    }
+   ]
+  },
+  "connectivity": {
+   "open": [
+    {
+     "floor": 0,
+     "fire_room_component": {
+      "r3": 3,
+      "r30": 12
+     },
+     "component_area_m2": {
+      "r3": 35.8,
+      "r30": 36.1
+     },
+     "connected_to_exterior": {
+      "r3": false,
+      "r30": false
+     },
+     "n_interior_components_ge2m2": 10,
+     "fire_rooms_mutually_connected": false
+    },
+    {
+     "floor": 1,
+     "fire_room_component": {
+      "r11": 5,
+      "r39": 12
+     },
+     "component_area_m2": {
+      "r11": 34.9,
+      "r39": 35.1
+     },
+     "connected_to_exterior": {
+      "r11": false,
+      "r39": false
+     },
+     "n_interior_components_ge2m2": 10,
+     "fire_rooms_mutually_connected": false
+    },
+    {
+     "floor": 2,
+     "fire_room_component": {
+      "r3": 3,
+      "r41": 12
+     },
+     "component_area_m2": {
+      "r3": 34.5,
+      "r41": 33.7
+     },
+     "connected_to_exterior": {
+      "r3": false,
+      "r41": false
+     },
+     "n_interior_components_ge2m2": 10,
+     "fire_rooms_mutually_connected": false
+    },
+    {
+     "floor": 3,
+     "fire_room_component": {
+      "r4": 3,
+      "r41": 12
+     },
+     "component_area_m2": {
+      "r4": 37.2,
+      "r41": 36.2
+     },
+     "connected_to_exterior": {
+      "r4": false,
+      "r41": false
+     },
+     "n_interior_components_ge2m2": 10,
+     "fire_rooms_mutually_connected": false
+    }
+   ],
+   "closed": [
+    {
+     "floor": 0,
+     "fire_room_component": {
+      "r3": 3,
+      "r30": 30
+     },
+     "component_area_m2": {
+      "r3": 26.7,
+      "r30": 26.7
+     },
+     "connected_to_exterior": {
+      "r3": false,
+      "r30": false
+     },
+     "n_interior_components_ge2m2": 30,
+     "fire_rooms_mutually_connected": false
+    },
+    {
+     "floor": 1,
+     "fire_room_component": {
+      "r11": 9,
+      "r39": 30
+     },
+     "component_area_m2": {
+      "r11": 30.1,
+      "r39": 30.0
+     },
+     "connected_to_exterior": {
+      "r11": false,
+      "r39": false
+     },
+     "n_interior_components_ge2m2": 20,
+     "fire_rooms_mutually_connected": false
+    },
+    {
+     "floor": 2,
+     "fire_room_component": {
+      "r3": 3,
+      "r41": 41
+     },
+     "component_area_m2": {
+      "r3": 12.4,
+      "r41": 11.4
+     },
+     "connected_to_exterior": {
+      "r3": false,
+      "r41": false
+     },
+     "n_interior_components_ge2m2": 40,
+     "fire_rooms_mutually_connected": false
+    },
+    {
+     "floor": 3,
+     "fire_room_component": {
+      "r4": 4,
+      "r41": 41
+     },
+     "component_area_m2": {
+      "r4": 12.4,
+      "r41": 11.4
+     },
+     "connected_to_exterior": {
+      "r4": false,
+      "r41": false
+     },
+     "n_interior_components_ge2m2": 40,
+     "fire_rooms_mutually_connected": false
+    }
+   ]
+  }
+ }
+}

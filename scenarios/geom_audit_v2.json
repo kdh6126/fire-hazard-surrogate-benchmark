@@ -1,0 +1,623 @@
+{
+ "Duplex": {
+  "grid": [
+   38,
+   107,
+   43
+  ],
+  "other_types_kept": {
+   "IfcFooting": 2256,
+   "IfcMember": 339
+  },
+  "exterior_doors": [
+   "M_Single-Flush:1250mm x 2010mm",
+   "M_Single-Flush:1250mm x 2010mm",
+   "M_Single-Glass 1:0813 x 2420mm",
+   "M_Single-Glass 1:0813 x 2420mm"
+  ],
+  "interior_doors": [
+   "M_Single-Flush:0762 x 2032mm:0",
+   "M_Single-Flush:0762 x 2032mm:0",
+   "M_Single-Flush:0864 x 2032mm:0",
+   "M_Single-Flush:0864 x 2032mm:0",
+   "M_Single-Flush:0864 x 2032mm:0",
+   "M_Single-Flush:0864 x 2032mm:0",
+   "M_Single-Flush:0864 x 2032mm:0",
+   "M_Single-Flush:0864 x 2032mm:0",
+   "M_Single-Flush:0762 x 2032mm:0",
+   "M_Single-Flush:0762 x 2032mm:0"
+  ],
+  "n_windows_closed": 24,
+  "dropped_cases": [
+   "duplex_f2_r2_h500",
+   "duplex_f2_r2_h1000"
+  ],
+  "voxels": {
+   "original": 43141,
+   "open": 38087,
+   "closed": 38681,
+   "door_leaf": 594,
+   "removed_space_opening_shells": 5182
+  },
+  "door_blockage": {
+   "original": [
+    {
+     "name": "M_Single-Flush:1250mm x 2010mm",
+     "blocked": 0.778
+    },
+    {
+     "name": "M_Single-Flush:1250mm x 2010mm",
+     "blocked": 0.778
+    },
+    {
+     "name": "M_Single-Flush:0762 x 2032mm:0",
+     "blocked": 1.0
+    },
+    {
+     "name": "M_Single-Flush:0762 x 2032mm:0",
+     "blocked": 1.0
+    },
+    {
+     "name": "M_Single-Flush:0864 x 2032mm:0",
+     "blocked": 1.0
+    },
+    {
+     "name": "M_Single-Flush:0864 x 2032mm:0",
+     "blocked": 1.0
+    },
+    {
+     "name": "M_Single-Flush:0864 x 2032mm:0",
+     "blocked": 1.0
+    },
+    {
+     "name": "M_Single-Flush:0864 x 2032mm:0",
+     "blocked": 1.0
+    },
+    {
+     "name": "M_Single-Flush:0864 x 2032mm:0",
+     "blocked": 1.0
+    },
+    {
+     "name": "M_Single-Flush:0864 x 2032mm:0",
+     "blocked": 1.0
+    },
+    {
+     "name": "M_Single-Glass 1:0813 x 2420mm",
+     "blocked": 0.833
+    },
+    {
+     "name": "M_Single-Glass 1:0813 x 2420mm",
+     "blocked": 1.0
+    },
+    {
+     "name": "M_Single-Flush:0762 x 2032mm:0",
+     "blocked": 1.0
+    },
+    {
+     "name": "M_Single-Flush:0762 x 2032mm:0",
+     "blocked": 1.0
+    }
+   ],
+   "open": [
+    {
+     "name": "M_Single-Flush:1250mm x 2010mm",
+     "blocked": 1.0
+    },
+    {
+     "name": "M_Single-Flush:1250mm x 2010mm",
+     "blocked": 1.0
+    },
+    {
+     "name": "M_Single-Flush:0762 x 2032mm:0",
+     "blocked": 0.0
+    },
+    {
+     "name": "M_Single-Flush:0762 x 2032mm:0",
+     "blocked": 0.0
+    },
+    {
+     "name": "M_Single-Flush:0864 x 2032mm:0",
+     "blocked": 0.0
+    },
+    {
+     "name": "M_Single-Flush:0864 x 2032mm:0",
+     "blocked": 0.0
+    },
+    {
+     "name": "M_Single-Flush:0864 x 2032mm:0",
+     "blocked": 0.0
+    },
+    {
+     "name": "M_Single-Flush:0864 x 2032mm:0",
+     "blocked": 0.0
+    },
+    {
+     "name": "M_Single-Flush:0864 x 2032mm:0",
+     "blocked": 0.0
+    },
+    {
+     "name": "M_Single-Flush:0864 x 2032mm:0",
+     "blocked": 0.0
+    },
+    {
+     "name": "M_Single-Glass 1:0813 x 2420mm",
+     "blocked": 1.0
+    },
+    {
+     "name": "M_Single-Glass 1:0813 x 2420mm",
+     "blocked": 1.0
+    },
+    {
+     "name": "M_Single-Flush:0762 x 2032mm:0",
+     "blocked": 0.0
+    },
+    {
+     "name": "M_Single-Flush:0762 x 2032mm:0",
+     "blocked": 0.0
+    }
+   ],
+   "closed": [
+    {
+     "name": "M_Single-Flush:1250mm x 2010mm",
+     "blocked": 1.0
+    },
+    {
+     "name": "M_Single-Flush:1250mm x 2010mm",
+     "blocked": 1.0
+    },
+    {
+     "name": "M_Single-Flush:0762 x 2032mm:0",
+     "blocked": 1.0
+    },
+    {
+     "name": "M_Single-Flush:0762 x 2032mm:0",
+     "blocked": 1.0
+    },
+    {
+     "name": "M_Single-Flush:0864 x 2032mm:0",
+     "blocked": 1.0
+    },
+    {
+     "name": "M_Single-Flush:0864 x 2032mm:0",
+     "blocked": 1.0
+    },
+    {
+     "name": "M_Single-Flush:0864 x 2032mm:0",
+     "blocked": 1.0
+    },
+    {
+     "name": "M_Single-Flush:0864 x 2032mm:0",
+     "blocked": 1.0
+    },
+    {
+     "name": "M_Single-Flush:0864 x 2032mm:0",
+     "blocked": 1.0
+    },
+    {
+     "name": "M_Single-Flush:0864 x 2032mm:0",
+     "blocked": 1.0
+    },
+    {
+     "name": "M_Single-Glass 1:0813 x 2420mm",
+     "blocked": 1.0
+    },
+    {
+     "name": "M_Single-Glass 1:0813 x 2420mm",
+     "blocked": 1.0
+    },
+    {
+     "name": "M_Single-Flush:0762 x 2032mm:0",
+     "blocked": 1.0
+    },
+    {
+     "name": "M_Single-Flush:0762 x 2032mm:0",
+     "blocked": 1.0
+    }
+   ]
+  },
+  "connectivity": {
+   "original": [
+    {
+     "floor": 0,
+     "fire_room_component": {
+      "r13": 16,
+      "r7": 8,
+      "r11": 13,
+      "r21": 29
+     },
+     "component_area_m2": {
+      "r13": 21.6,
+      "r7": 21.6,
+      "r11": 11.8,
+      "r21": 11.6
+     },
+     "connected_to_exterior": {
+      "r13": false,
+      "r7": false,
+      "r11": false,
+      "r21": false
+     },
+     "n_interior_components_ge2m2": 9,
+     "fire_rooms_mutually_connected": false
+    },
+    {
+     "floor": 1,
+     "fire_room_component": {
+      "r9": 9,
+      "r22": 22,
+      "r6": 6,
+      "r29": 29
+     },
+     "component_area_m2": {
+      "r9": 17.9,
+      "r22": 17.9,
+      "r6": 17.9,
+      "r29": 17.9
+     },
+     "connected_to_exterior": {
+      "r9": false,
+      "r22": false,
+      "r6": false,
+      "r29": false
+     },
+     "n_interior_components_ge2m2": 12,
+     "fire_rooms_mutually_connected": false
+    },
+    {
+     "floor": 2,
+     "fire_room_component": {
+      "r2": 2
+     },
+     "component_area_m2": {
+      "r2": 122.2
+     },
+     "connected_to_exterior": {
+      "r2": false
+     },
+     "n_interior_components_ge2m2": 1,
+     "fire_rooms_mutually_connected": false
+    }
+   ],
+   "open": [
+    {
+     "floor": 0,
+     "fire_room_component": {
+      "r13": 8,
+      "r7": 6,
+      "r11": 8,
+      "r21": 6
+     },
+     "component_area_m2": {
+      "r13": 43.3,
+      "r7": 43.4,
+      "r11": 43.3,
+      "r21": 43.4
+     },
+     "connected_to_exterior": {
+      "r13": false,
+      "r7": false,
+      "r11": false,
+      "r21": false
+     },
+     "n_interior_components_ge2m2": 4,
+     "fire_rooms_mutually_connected": true
+    },
+    {
+     "floor": 1,
+     "fire_room_component": {
+      "r9": 5,
+      "r22": 15,
+      "r6": 4,
+      "r29": 15
+     },
+     "component_area_m2": {
+      "r9": 27.4,
+      "r22": 43.8,
+      "r6": 18.4,
+      "r29": 43.8
+     },
+     "connected_to_exterior": {
+      "r9": false,
+      "r22": false,
+      "r6": false,
+      "r29": false
+     },
+     "n_interior_components_ge2m2": 6,
+     "fire_rooms_mutually_connected": true
+    },
+    {
+     "floor": 2,
+     "fire_room_component": {
+      "r2": 1
+     },
+     "component_area_m2": {
+      "r2": 250.7
+     },
+     "connected_to_exterior": {
+      "r2": true
+     },
+     "n_interior_components_ge2m2": 0,
+     "fire_rooms_mutually_connected": false
+    }
+   ],
+   "closed": [
+    {
+     "floor": 0,
+     "fire_room_component": {
+      "r13": 8,
+      "r7": 6,
+      "r11": 8,
+      "r21": 6
+     },
+     "component_area_m2": {
+      "r13": 40.6,
+      "r7": 41.3,
+      "r11": 40.6,
+      "r21": 41.3
+     },
+     "connected_to_exterior": {
+      "r13": false,
+      "r7": false,
+      "r11": false,
+      "r21": false
+     },
+     "n_interior_components_ge2m2": 5,
+     "fire_rooms_mutually_connected": true
+    },
+    {
+     "floor": 1,
+     "fire_room_component": {
+      "r9": 6,
+      "r22": 18,
+      "r6": 4,
+      "r29": 25
+     },
+     "component_area_m2": {
+      "r9": 17.9,
+      "r22": 17.9,
+      "r6": 17.9,
+      "r29": 17.9
+     },
+     "connected_to_exterior": {
+      "r9": false,
+      "r22": false,
+      "r6": false,
+      "r29": false
+     },
+     "n_interior_components_ge2m2": 11,
+     "fire_rooms_mutually_connected": false
+    },
+    {
+     "floor": 2,
+     "fire_room_component": {
+      "r2": 1
+     },
+     "component_area_m2": {
+      "r2": 250.7
+     },
+     "connected_to_exterior": {
+      "r2": true
+     },
+     "n_interior_components_ge2m2": 0,
+     "fire_rooms_mutually_connected": false
+    }
+   ]
+  }
+ },
+ "FZK-Haus": {
+  "grid": [
+   73,
+   65,
+   30
+  ],
+  "other_types_kept": {
+   "IfcMember": 2784,
+   "IfcSite": 7300
+  },
+  "exterior_doors": [
+   "Haustuer",
+   "Terrassentuer"
+  ],
+  "interior_doors": [
+   "Innentuer-1",
+   "Innentuer-2",
+   "Innentuer-3"
+  ],
+  "n_windows_closed": 11,
+  "dropped_cases": [],
+  "voxels": {
+   "original": 28294,
+   "open": 27360,
+   "closed": 27738,
+   "door_leaf": 378,
+   "removed_space_opening_shells": 768
+  },
+  "door_blockage": {
+   "original": [
+    {
+     "name": "Innentuer-1",
+     "blocked": 1.0
+    },
+    {
+     "name": "Innentuer-2",
+     "blocked": 1.0
+    },
+    {
+     "name": "Innentuer-3",
+     "blocked": 1.0
+    },
+    {
+     "name": "Haustuer",
+     "blocked": 1.0
+    },
+    {
+     "name": "Terrassentuer",
+     "blocked": 1.0
+    }
+   ],
+   "open": [
+    {
+     "name": "Innentuer-1",
+     "blocked": 0.0
+    },
+    {
+     "name": "Innentuer-2",
+     "blocked": 0.0
+    },
+    {
+     "name": "Innentuer-3",
+     "blocked": 0.0
+    },
+    {
+     "name": "Haustuer",
+     "blocked": 1.0
+    },
+    {
+     "name": "Terrassentuer",
+     "blocked": 1.0
+    }
+   ],
+   "closed": [
+    {
+     "name": "Innentuer-1",
+     "blocked": 1.0
+    },
+    {
+     "name": "Innentuer-2",
+     "blocked": 1.0
+    },
+    {
+     "name": "Innentuer-3",
+     "blocked": 1.0
+    },
+    {
+     "name": "Haustuer",
+     "blocked": 1.0
+    },
+    {
+     "name": "Terrassentuer",
+     "blocked": 1.0
+    }
+   ]
+  },
+  "connectivity": {
+   "original": [
+    {
+     "floor": 0,
+     "fire_room_component": {
+      "r6": 6,
+      "r7": 7,
+      "r2": 2,
+      "r5": 5
+     },
+     "component_area_m2": {
+      "r6": 20.2,
+      "r7": 18.6,
+      "r2": 13.8,
+      "r5": 10.8
+     },
+     "connected_to_exterior": {
+      "r6": false,
+      "r7": false,
+      "r2": false,
+      "r5": false
+     },
+     "n_interior_components_ge2m2": 6,
+     "fire_rooms_mutually_connected": false
+    },
+    {
+     "floor": 1,
+     "fire_room_component": {
+      "r2": 2
+     },
+     "component_area_m2": {
+      "r2": 51.2
+     },
+     "connected_to_exterior": {
+      "r2": false
+     },
+     "n_interior_components_ge2m2": 1,
+     "fire_rooms_mutually_connected": false
+    }
+   ],
+   "open": [
+    {
+     "floor": 0,
+     "fire_room_component": {
+      "r6": 2,
+      "r7": 2,
+      "r2": 2,
+      "r5": 2
+     },
+     "component_area_m2": {
+      "r6": 86.4,
+      "r7": 86.4,
+      "r2": 86.4,
+      "r5": 86.4
+     },
+     "connected_to_exterior": {
+      "r6": false,
+      "r7": false,
+      "r2": false,
+      "r5": false
+     },
+     "n_interior_components_ge2m2": 1,
+     "fire_rooms_mutually_connected": true
+    },
+    {
+     "floor": 1,
+     "fire_room_component": {
+      "r2": 2
+     },
+     "component_area_m2": {
+      "r2": 51.2
+     },
+     "connected_to_exterior": {
+      "r2": false
+     },
+     "n_interior_components_ge2m2": 1,
+     "fire_rooms_mutually_connected": false
+    }
+   ],
+   "closed": [
+    {
+     "floor": 0,
+     "fire_room_component": {
+      "r6": 2,
+      "r7": 5,
+      "r2": 2,
+      "r5": 4
+     },
+     "component_area_m2": {
+      "r6": 44.1,
+      "r7": 18.6,
+      "r2": 44.1,
+      "r5": 10.8
+     },
+     "connected_to_exterior": {
+      "r6": false,
+      "r7": false,
+      "r2": false,
+      "r5": false
+     },
+     "n_interior_components_ge2m2": 4,
+     "fire_rooms_mutually_connected": true
+    },
+    {
+     "floor": 1,
+     "fire_room_component": {
+      "r2": 2
+     },
+     "component_area_m2": {
+      "r2": 51.2
+     },
+     "connected_to_exterior": {
+      "r2": false
+     },
+     "n_interior_components_ge2m2": 1,
+     "fire_rooms_mutually_connected": false
+    }
+   ]
+  }
+ }
+}
